@@ -1,0 +1,244 @@
+genre_id,genre,rank,app_id,title,developer,installs,score,evidence
+FINANCE,Финансы,1,ru.tsk.ftc.bender.qpay,Korona,"MOLIYA CONSULT, MCHJ XK",27215929,4.45,address;website .uz
+FINANCE,Финансы,2,air.com.ssdsoftwaresolutions.clickuz,Click SuperApp,Click JSC,25962973,4.74,address;email .uz;website .uz
+FINANCE,Финансы,3,uz.dida.payme,payme - переводы и платежи,Paymego,25197350,4.73,address;email .uz;website .uz;package uz
+FINANCE,Финансы,4,uz.soliq.mobile,Soliq,YANGI TEXNOLOGIYALAR ILMIY-AXBOROT MARKAZI,19068323,4.31,address;email .uz;website .uz;package uz
+FINANCE,Финансы,5,uz.kapitalbank.android,Uzum Bank онлайн. Узбекистан,Uzum,18112129,4.75,address;email .uz;website .uz;package uz
+FINANCE,Финансы,6,ge.space.app.uzbekistan,TBC Bank Uzbekistan,TBC UZ,15075951,4.65,address;email .uz;website .uz
+FINANCE,Финансы,7,uz.paynet.app,Paynet – Денежные переводы,"PAYNET, AJ",14593919,4.88,address;email .uz;website .uz;package uz
+FINANCE,Финансы,8,uz.anormobile.retail,Anorbank,AO ANOR BANK,10885583,4.73,address;email .uz;website .uz;package uz
+FINANCE,Финансы,9,uz.tune.xazna,xazna,XAZNA,10748502,4.3,address;package uz
+FINANCE,Финансы,10,uz.paymart.paymart_mobile,Uzum Nasiya: рассрочка товаров,Uzum,7894830,4.61,address;website .uz;package uz
+SHOPPING,Покупки,1,uz.uzum.app,Uzum Market: Internet do‘kon,Uzum,27618451,4.78,address;website .uz;package uz
+SHOPPING,Покупки,2,com.torg.torg,OLX Объявления Узбекистана,OLX Classifieds,19703896,4.69,address;email .uz;website .uz
+SHOPPING,Покупки,3,uz.birbir.app,BirBir: продавайте и покупайте,DOSKA,4048693,4.71,address;website .uz;package uz
+SHOPPING,Покупки,4,uz.loyalty.korzinka,Korzinka,Anglesey Food FE LLC,3809155,4.78,address;email .uz;website .uz;package uz
+SHOPPING,Покупки,5,com.aliftech.alifshop,Alif Shop: маркетплейс техники,Aliftech,3518950,4.77,address;email .uz;website .uz
+SHOPPING,Покупки,6,com.zerofinance,Zero,Technologia-CA,990706,4.5,address
+SHOPPING,Покупки,7,com.texnomart.app,Texnomart: nasiyaga texnika,Texnomart,935812,4.69,address;website .uz
+SHOPPING,Покупки,8,com.abusahiy.shop,Sahiy Market – Tez va Oson,Abusahiy,893988,3.27,address;email .uz;website .uz
+SHOPPING,Покупки,9,com.olcha.ecommerce,Olcha,Olcha LLC,491638,3.72,address;website .uz
+SHOPPING,Покупки,10,uz.asaxiy.market,Asaxiy Market,asaxiy uz,395738,4.7,address;website .uz;package uz
+BUSINESS,Бизнес,1,uz.beeline.odp,hambi (Beeline Uzbekistan),"""UNITEL"" LLC",18065978,4.32,address;email .uz;website .uz;package uz
+BUSINESS,Бизнес,2,uz.uztelecom.telecom,My Uztelecom,"""Uzbektelecom"" JSC",10793496,4.0,address;email .uz;website .uz;package uz
+BUSINESS,Бизнес,3,uz.mobiuz.mobiservice,Mobiuz,"ООО ""Universal Mobile Systems""",5351673,4.17,address;email .uz;package uz
+BUSINESS,Бизнес,4,uz.egov.oneId,OneID mobile,EGOV,5203283,4.63,address;website .uz;package uz
+BUSINESS,Бизнес,5,com.veon.oq,OQ,"""UNITEL"" LLC",3587852,4.56,address;email .uz;website .uz
+BUSINESS,Бизнес,6,uz.uzinfocom.myid,MyID Узбекистан,UZINFOCOM,2257113,4.69,address;email .uz;website .uz;package uz
+BUSINESS,Бизнес,7,uz.auction.v2,e-auksion,E-AUKSION,1231738,4.82,address;website .uz;package uz
+BUSINESS,Бизнес,8,boss.sales.accounting.crm.business.trade.debit.invoice.profit_1c,Бухгалтерия | Касса и склад,1C-RARUS TAS,785096,4.77,address
+BUSINESS,Бизнес,9,uz.agrobank.marketplace,Chakana,"AGROBANK, ATB",720589,3.5,address;website .uz;package uz
+BUSINESS,Бизнес,10,uz.fb.cib.mobile.xalqbank_new,Xalq Bank Business,JSC Xalq banki,533185,3.68,address;website .uz;package uz
+TOOLS,Инструменты,1,uz.uzinfocom.mygov,MyGov: Davlat xizmatlari,UZINFOCOM,15062561,4.73,address;email .uz;website .uz;package uz
+TOOLS,Инструменты,2,com.baxtiyorov.security,Apk Qo'riqchi,O'zbekiston Respublikasi IIV,9278124,4.14,address
+TOOLS,Инструменты,3,uz.yt.idcard.eimzo,E-IMZO (ID Card),YANGI TEXNOLOGIYALAR ILMIY-AXBOROT MARKAZI,709304,4.09,address;email .uz;website .uz;package uz
+TOOLS,Инструменты,4,ru.supremeapp.namozkitobi,Namoz Kitobi - Намоз Китоби,SupremeApp,607830,4.66,address;website .uz
+TOOLS,Инструменты,5,com.birda.imei,Birda,The Able Technologies,537450,3.83,address;email .uz
+TOOLS,Инструменты,6,uz.kontrakt.eduuz,Kontrakt Edu,Raqamli taʼlim markazi,348737,4.49,address;email .uz;website .uz;package uz
+TOOLS,Инструменты,7,uz.cyber102.cyber102,CyberHimoya (SamCyber102),Jasur Jiyanbaev,207132,4.5,address;email .uz;website .uz;package uz
+TOOLS,Инструменты,8,xyz.teamgravity.notepad,"Eslatma: Yengil, Oson, Tezkor",Team Gravity,172117,4.73,address
+TOOLS,Инструменты,9,uz.salesdoctor,SD Agent - Управление заказами,Sales Doctor Solution,160859,4.38,address;package uz
+TOOLS,Инструменты,10,uz.uniconsoft.ehuquqshunos,E-huquqshunos,UNICONSOFT LLC,137526,4.12,address;email .uz;website .uz;package uz
+ENTERTAINMENT,Развлечения,1,uz.i_tv.player,"iTV – кино, мультфильмы и ТВ",ALPHAZET TECHNOLOGIES LLC,7275025,4.68,address;email .uz;website .uz;package uz
+ENTERTAINMENT,Развлечения,2,com.ucell.aladdin,Al-Chiroq,First IT Group,5955601,4.03,address;website .uz
+ENTERTAINMENT,Развлечения,3,uz.telecom.telecomtv,TelecomTV — онлайн ТВ каналы,"""Uzbektelecom"" JSC",3318271,4.53,address;package uz
+ENTERTAINMENT,Развлечения,4,uz.allplay.app,"Allplay: кино, музыка, книги",Allmedia Safe Service LLC,2854310,3.95,address;website .uz;package uz
+ENTERTAINMENT,Развлечения,5,ru.ag.kinom,"KINOM — фильмы, сериалы и ТВ!","""UNITEL"" LLC",1647325,3.97,address;email .uz;website .uz
+ENTERTAINMENT,Развлечения,6,uz.allplay.apptv,Allplay TV: Фильмы и сериалы,Allmedia Safe Service LLC,1401090,3.64,address;website .uz;package uz
+ENTERTAINMENT,Развлечения,7,uz.comnet.tvcomstb,"TVCOM: фильмы, сериалы и ТВ","OOO ""TVPLUS""",1378437,4.58,address;email .uz;website .uz;package uz
+ENTERTAINMENT,Развлечения,8,uz.plus.app,Yangi.TV+,Kinolar TV LLC,1209523,4.71,address;package uz
+ENTERTAINMENT,Развлечения,9,uz.i_tv.player.tv,"iTV: kino, seriallar va TV",ALPHAZET TECHNOLOGIES LLC,1051060,3.99,address;email .uz;website .uz;package uz
+ENTERTAINMENT,Развлечения,10,com.tarona_tv,Riya Play,KINOBEST MEDIA LLC,909247,3.52,address;website .uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,1,uz.kashapp.road24jarimalar,Road24 Jarimalar Tekshirish,Kash App MchJ,10936633,4.73,address;website .uz;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,2,uz.autodoc.saferoad24,Safe Service,Autodoc-mchj.uz,4213931,4.48,address;email .uz;website .uz;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,3,uz.ali.avto,Yo'l harakati qoidalari,Saymov Alibek,2828279,4.54,address;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,4,uz.genesis.asop,ATTO,ATTO,2152901,4.56,address;website .uz;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,5,uzavtosanoat.uz,UzAutoSavdo,UzAuto,1509657,3.59,address;email .uz;website .uz;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,6,uz.uzairways,Uzbekistan Airways,Uzbekistan Airways,1281633,,address;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,7,uz.uzum.avto.android,Uzum Avto: авторынок онлайн,Uzum,1114806,4.83,address;email .uz;website .uz;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,8,uz.udevs.rizo_taxi_mobile,Rizo GO: такси и доставка,RIZO,1038652,4.83,address;package uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,9,com.orient.motors,Abozor,"NURAFSHON AUTO ZONE, MCHJ",788885,4.76,address;email .uz;website .uz
+AUTO_AND_VEHICLES,Автомобили и транспорт,10,uz.uzavtomotobelgi.avtoraqam,AvtoRaqam: DRB rasmiy ilovasi,"""UZAVTOMOTOBELGI"" DUK",763584,3.85,address;website .uz;package uz
+EDUCATION,Образование,1,uz.kundalik.mobile,eMaktab.Oila,Kundalik LLC,9596228,4.07,address;package uz
+EDUCATION,Образование,2,uz.ibrat.farzandlari,Ibrat Academy,Ibrat Farzandlari,3749634,4.68,address;website .uz;package uz
+EDUCATION,Образование,3,uz.teacherJournal.app,eMaktab.Jurnal,Kundalik LLC,2581524,4.06,address;package uz
+EDUCATION,Образование,4,com.tmetjem.hemis,HEMIS,Raqamli taʼlim markazi,2426422,4.4,address;website .uz
+EDUCATION,Образование,5,uz.usoft.waiodictionary,Wisdom EnglishUzbek dictionary,Wisdom Ltd,2170630,3.96,address;website .uz;package uz
+EDUCATION,Образование,6,uz.alquran.mobile.application,Al Quran - القران,"""Al Quran Mass Media"" LLC",1128853,4.82,address;email .uz;website .uz;package uz
+EDUCATION,Образование,7,uz.osonprava.app,Oson Prava - Avto Test 2026,"ООО ""Creative People""",1044977,4.8,address;email .uz;website .uz;package uz
+EDUCATION,Образование,8,uz.uztozedu.ustozai,Ustoz AI,Ustoz EDU,646652,4.73,address;package uz
+EDUCATION,Образование,9,uz.englify.englify_client_mobile,Englify,EnglifySchool,637798,4.79,address;website .uz;package uz
+EDUCATION,Образование,10,uz.intalim,InTalim,NEXT DEVELOPERS TEAM,518270,4.79,address;website .uz;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,1,com.smartbox.dictionary,English-Uzbek Dictionary,SmartBox,4216051,4.51,address
+BOOKS_AND_REFERENCE,Книги и справочники,2,uz.smartbase.myinspector,Mening Inspektorim,O'zbekiston Respublikasi Ichki Ishlar Vazirligi,3122159,3.56,address;email .uz;website .uz;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,3,uz.mutolaa.commercial.mutolaa,Mutolaa,Mutolaaxona,2756975,4.79,address;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,4,uz.murodjon_sattorov.namozoqishniorganish,Namoz o'qishni o'rganish,Useful apps LLC,2507930,4.69,address;website .uz;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,5,zikr.arabic.uz.zikrlar,Зикр ва дуолар,Hilol Nashr nashriyoti,1912986,4.62,address;email .uz;website .uz
+BOOKS_AND_REFERENCE,Книги и справочники,6,uz.hilal.namoz,Намоз,Hilol Nashr nashriyoti,1614253,4.79,address;email .uz;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,7,uz.hilal.tafsir,Тафсири Ҳилол,Hilol Nashr nashriyoti,1484164,4.83,address;email .uz;website .uz;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,8,uz.hilolnashr.quran_word_by_word,Қуръони Карим (сўзма-сўз),Hilol Nashr nashriyoti,1379545,4.71,address;email .uz;website .uz;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,9,uz.meganet.uzmobile,Uzmobile - Мобильный помощник,Rasmiy Mobile Operator XK,1376155,4.05,address;package uz
+BOOKS_AND_REFERENCE,Книги и справочники,10,com.pdduzbekistanafree,Йўл Ҳаракати Қоидалари - ЎЗБ,WEBSPEKTR,1011471,4.71,address;website .uz
+HEALTH_AND_FITNESS,Здоровье и фитнес,1,fitness.online.app,"Фитнес тренировки в зале, дома",FITNESS ONLINE LLC,9668918,4.98,address
+HEALTH_AND_FITNESS,Здоровье и фитнес,2,uz.uzinfocom.dmed,DMED,UZINFOCOM,3161333,4.71,address;email .uz;website .uz;package uz
+HEALTH_AND_FITNESS,Здоровье и фитнес,3,uz.ovi.client,OVI,"OVI UNICORN, MChJ",1152039,4.37,address;email .uz;website .uz;package uz
+HEALTH_AND_FITNESS,Здоровье и фитнес,4,uz.uzinfocom.dmedpro,DMED Pro,UZINFOCOM,633519,3.92,address;email .uz;website .uz;package uz
+HEALTH_AND_FITNESS,Здоровье и фитнес,5,com.rarus.gyms,Фитнес: Тренировки Дома|в Зале,1C-RARUS TAS,436320,4.5,address
+HEALTH_AND_FITNESS,Здоровье и фитнес,6,com.neotech.ou7,OU7 TRAINING фитнес и спорт,OU7 Apps,268643,4.89,address;email .uz;website .uz
+HEALTH_AND_FITNESS,Здоровье и фитнес,7,com.momplus.app,Homiladorlik va onalik | Mom+,Mom+ Team,264077,4.82,address
+HEALTH_AND_FITNESS,Здоровье и фитнес,8,com.ibrohim.nutriflow,30 Fit – Sog'lom ozish,Abroham,33895,4.6,address
+HEALTH_AND_FITNESS,Здоровье и фитнес,9,uz.teamwork.onlinehamshiraclient,Onlayn Hamshira,ONLAYN HAMSHIRA LLC,18991,4.28,address;website .uz;package uz
+HEALTH_AND_FITNESS,Здоровье и фитнес,10,uz.dugonam.mobile,Dugonam: календарь месячных,Mobile Pro Solutions,13966,4.78,address;website .uz;package uz
+COMMUNICATION,Связь,1,uz.ucell.ucellmobile,Ucell,"""COSCOM"" LLC",6030234,4.68,address;email .uz;website .uz;package uz
+COMMUNICATION,Связь,2,io.github.uzbekjon,"USSD KODLAR - Uzmobile, Mobiuz",Rasmiy Mobile Operator XK,2820957,4.64,address
+COMMUNICATION,Связь,3,uz.pdp.ussd_cods,"USSD KODLAR Uzmobile, Mobiuz",IMKON MOBIL ALOQA,1830424,4.33,address;package uz
+COMMUNICATION,Связь,4,uz.pdp.ussdnew,USSD Mobile - Mobiuz Uzmobile,PDP UNIVERSITY,1785003,3.99,address;website .uz;package uz
+COMMUNICATION,Связь,5,uz.unnarsx.cherrygram,Cherrygram,unn::ars X,664495,4.63,address;package uz
+COMMUNICATION,Связь,6,uz.pdp.uzmobile,UZTELECOM 4G Dealer Uzmobile,IMKON MOBIL ALOQA,467749,4,address;website .uz;package uz
+COMMUNICATION,Связь,7,uz.pdp.ussd5,USSD Kodlar Uzmobile Mobiuz,IMKON MOBIL ALOQA,209240,4.15,address;website .uz;package uz
+COMMUNICATION,Связь,8,org.l5.ussd6,Kearakli operator kodlari,Tinchgram.com,117987,3.92,address
+COMMUNICATION,Связь,9,uz.ishtop.app,IshTop — Работа и сотрудники,Mobilchi Aka,109552,3.51,address;package uz
+COMMUNICATION,Связь,10,uz.pdp.ussd3,USSD Max Uzmobile Mobiuz,IMKON MOBIL ALOQA,78812,4.57,address;website .uz;package uz
+LIFESTYLE,Стиль жизни,1,uz.islom,islom.uz ilovasi,Islom.uz,5861424,4.75,address;website .uz;package uz
+LIFESTYLE,Стиль жизни,2,ru.supremeapp.namozvaqti,Namoz Vaqti Budilnik 2027,SupremeApp,1397752,4.61,address;website .uz
+LIFESTYLE,Стиль жизни,3,com.sabgames.ramazonuz,Islom. Namoz. Ramazon. Qur'on.,SAB LAB LLC,1259504,4.66,address
+LIFESTYLE,Стиль жизни,4,uz.mib.center.it,mib.uz,MIB IT Center,983140,3.75,address;website .uz;package uz
+LIFESTYLE,Стиль жизни,5,com.prayertime.namozvaqtiuz,Время намаза,NAMOZ VAQTI,634205,4.76,address;website .uz
+LIFESTYLE,Стиль жизни,6,uz.behadllc.ramdancalendar,Ramazon taqvimi: Namoz vaqti,Jakha Soft,422414,4.67,address;package uz
+LIFESTYLE,Стиль жизни,7,uz.muslim.islom.namoz,Muslim UZ: Qur’on Azon Namoz,SAWRIY APPS,412732,4.76,address;package uz
+LIFESTYLE,Стиль жизни,8,ru.supremeapp.prayertimes,Namoz Vaqtlari 2027,SupremeApp,406374,4.58,address;website .uz
+LIFESTYLE,Стиль жизни,9,uz.digital_tashkent.xalq_nazorati,Xalq Nazorati,Raqamli rivojlanish departamenti,126115,2.02,address;email .uz;website .uz;package uz
+LIFESTYLE,Стиль жизни,10,uz.my_meninguyim_beta,Mening uyim,Qurilish sohasida AKT markazi,90354,2.97,address;email .uz;website .uz;package uz
+FOOD_AND_DRINK,Еда и напитки,1,uz.uzum.tezkor,Uzum Tezkor: доставка еды,Uzum,4236589,4.9,address;package uz
+FOOD_AND_DRINK,Еда и напитки,2,com.korzinka.go,Korzinka Go доставка продуктов,Anglesey Food FE LLC,1451683,4.77,address;email .uz;website .uz
+FOOD_AND_DRINK,Еда и напитки,3,uz.bellissimo.app,Bellissimo Pizza,Bellissimo Pizza,1375764,4.69,address;email .uz;website .uz;package uz
+FOOD_AND_DRINK,Еда и напитки,4,com.safiabakerycafe.app,Safia Cafe & Bakery,Safia cafe & bakery,875774,4.86,address;email .uz
+FOOD_AND_DRINK,Еда и напитки,5,uz.makfood.service.evos,EVOS,"""MAK FOOD SERVICE"" LLC",848973,4.19,address;email .uz;website .uz;package uz
+FOOD_AND_DRINK,Еда и напитки,6,com.apexorder,Apexpizza,Apexpizza,275637,3.58,address;website .uz
+FOOD_AND_DRINK,Еда и напитки,7,com.makro.hive_dart,Makro App,DARVOZA SAVDO,237049,4.07,address;website .uz
+FOOD_AND_DRINK,Еда и напитки,8,com.sariqbola.pizza,Sariq Bola Pizza,Rasul Rasulov,234266,4.86,address
+FOOD_AND_DRINK,Еда и напитки,9,uz.udevs.maxway_client_mobile,MaxWay,Delever  LLC,103060,2.84,address;email .uz;website .uz;package uz
+FOOD_AND_DRINK,Еда и напитки,10,uz.yemak.app,Yemak: Taom yetkazish xizmati,OPEN WEB,69090,4.91,address;email .uz;website .uz;package uz
+GAME_WORD,Словесные,1,com.uzprog.wg3,Сўз Ўйини: Сўз Топ,UzProg,4706658,4.63,address;website .uz
+GAME_WORD,Словесные,2,com.uzprog.wgcross,Сўз Ўйини Кроссворд,UzProg,734862,4.46,address
+GAME_WORD,Словесные,3,com.uzprog.wg2,СЎЗ ИЗЛА: СЎЗ ЎЙИНИ 2,UzProg,435104,4.3,address
+GAME_WORD,Словесные,4,com.uzprog.wordpuzzle,Сўз Ўйини 2026,UzProg,403368,3.95,address
+GAME_WORD,Словесные,5,com.uzprog.wg,СЎЗ ЎЙИНИ,UzProg,224141,4.47,address
+GAME_WORD,Словесные,6,com.uzprog.krossvord,"Катак: Сўз Ўйини, Кроссворд",UzProg,73258,4.47,address
+GAME_WORD,Словесные,7,com.uzprog.sozlartoplami,Сўзлар Тўплами,UzProg,32463,4.26,address
+GAME_WORD,Словесные,8,com.uzprog.azora,AZORA: Игра в слова,UzProg,20371,4.42,address
+GAME_WORD,Словесные,9,com.uzprog.wordchain,So‘z Zanjiri: So‘z O‘yini,UzProg,1797,3.4,address
+GAME_EDUCATIONAL,Обучающие,1,com.amayasoft.bookstorem4.ru,Сказки и головоломки для детей,MATH GAMES FOR TODDLERS AND KIDS,3849757,4.69,address
+GAME_EDUCATIONAL,Обучающие,2,com.HilolNashr.OlimBola,Olim Bola,Hilol Nashr nashriyoti,667386,4.27,address;email .uz;website .uz
+GAME_EDUCATIONAL,Обучающие,3,com.unitedsoft.bekvalola,Bek va Lola,United Soft LLC.,506211,4.38,address;email .uz;website .uz
+GAME_EDUCATIONAL,Обучающие,4,com.mathgames.kids,Math for Kids: Learning Games,Game Tunes,55602,,address
+GAME_EDUCATIONAL,Обучающие,5,uz.dawo.namoz.namoz3d,Namoz 3D,Islomov Odilhon Rustamovich,50427,4.9,address;website .uz;package uz
+GAME_EDUCATIONAL,Обучающие,6,aziz.quiz,Uzbekcha Viktorina - Shaharlar,Azizbek Rasulmetov,27855,4.63,address
+GAME_EDUCATIONAL,Обучающие,7,com.mathgamesfortoddlers.math.facts.kids.learning.games,Весёлая математика для детей,MATH GAMES FOR TODDLERS AND KIDS,17162,,address
+GAME_EDUCATIONAL,Обучающие,8,com.javohir.easymath,Oson Matematika,JAVOKHIR RAKHMATULLAEV,11642,4.38,address
+NEWS_AND_MAGAZINES,Новости и журналы,1,uz.muloqot.daryo,Daryo — O‘zbekiston xabarlari,Daryo.uz,2164250,3.63,address;email .uz;website .uz;package uz
+NEWS_AND_MAGAZINES,Новости и журналы,2,uz.kun.app,Kun.uz - Новости Узбекистана,Open Engine,2047204,4.12,address;email .uz;website .uz;package uz
+NEWS_AND_MAGAZINES,Новости и журналы,3,com.softtechmobile.sports,Sports.uz,Render Systems,196175,3.65,address;email .uz;website .uz
+NEWS_AND_MAGAZINES,Новости и журналы,4,com.afishamedia.gazeta,Gazeta.uz,Afisha Media,173177,3.33,address;email .uz;website .uz
+NEWS_AND_MAGAZINES,Новости и журналы,5,com.qalpampir.qalampir.uz,QALAMPIR.UZ - Новости Узбекист,Qalampir LLC,152804,4.24,address;website .uz;package uz
+NEWS_AND_MAGAZINES,Новости и журналы,6,com.uza,UZA,OKS Technologies,1290,4.54,address;email .uz;website .uz
+SOCIAL,Социальные,1,com.km.trans,3TM,Zör Bus Company,3193678,4.08,address
+SOCIAL,Социальные,2,uz.codingtech.messengerapp,Novagram Messenger,VipAds LLC,324463,4.76,address;package uz
+SOCIAL,Социальные,3,app.nikoh,Nikoh,Mohirlar,309401,4.34,address
+SOCIAL,Социальные,4,uz.myihma.app,My IHMA,National Agency for Social Protection,108277,4.15,address;email .uz;website .uz;package uz
+SOCIAL,Социальные,5,com.tinchgram.app,Tinchgram,Tinchgram.com,84706,4.9,address
+SOCIAL,Социальные,6,consular_services_uzb.org,Consular Services,MFA UZB,26184,4.37,address;website .uz
+SOCIAL,Социальные,7,uz.jft.client,Jobish: работа и вакансии,JOBISH,16909,4.33,address;email .uz;website .uz;package uz
+SOCIAL,Социальные,8,com.technocorp.ombudsman,Ombudsman,Technocorp,7221,3.52,address;email .uz;website .uz
+PARENTING,Родительство,1,com.isoma.homiladavri,Homiladorlik davri,UNTEC LLC,1932927,4.73,address;website .uz
+PARENTING,Родительство,2,uz.pregnancy.calendar,Lalu - Homiladorlik maktabi,Lalu Family,1203562,4.89,address;email .uz;package uz
+PARENTING,Родительство,3,uz.kundalik.tracker,eMaktab.Treker,Kundalik LLC,338902,4.31,address;package uz
+PARENTING,Родительство,4,uz.homiladorlik.maktabi.app,Femly,ABU IT HUB,102190,4.19,address;website .uz;package uz
+PARENTING,Родительство,5,app.femmy.ai.behad,Femmy - Ayollar Kalendari,Bloomy LLC,82832,4.36,address;website .uz
+PARENTING,Родительство,6,com.onapulseai.mobile,Onalik Baxti | Homiladorlik,ABU IT HUB,42130,4.7,address;website .uz
+MEDICAL,Медицина,1,uz.oson.apteka,Oson Apteka,OSON APTEKA LLC,1695616,4.7,address;email .uz;website .uz;package uz
+MEDICAL,Медицина,2,io.fomdev.arzonapteka,ArzonApteka — Поиск лекарств,FOM Group,1193169,4.66,address;website .uz
+MEDICAL,Медицина,3,uz.medicalka.patient,Medicalka: врачи и аптеки,Medicalka LLC,95143,4.22,address;package uz
+MEDICAL,Медицина,4,com.app.pharmacy1069,Apteka 1069,SorizDiomed.  Apteka 1069,35891,4.13,address;website .uz
+MEDICAL,Медицина,5,uz.citypharm.app,CityPharm,Citypharm,22982,3,address;website .uz;package uz
+MEDICAL,Медицина,6,uz.pharm.mobile,MedFarm,THE PHARMACEUTICAL INDUSTRY DEVELOPMENT AGENCY,21207,3.59,address;email .uz;website .uz;package uz
+MEDICAL,Медицина,7,com.dorim.price,Dorim Provizor,Dorim,20678,4.41,address
+MEDICAL,Медицина,8,uz.luma.app,LUMA-homiladorlik kuzatuvi,Refleca,6835,4.33,address;package uz
+TRAVEL_AND_LOCAL,Путешествия и места,1,com.axonlogic.uzrailway,Uzrailway tickets,Axon Logic MChJ,1950107,3.27,address;email .uz;website .uz
+TRAVEL_AND_LOCAL,Путешествия и места,2,uz.royal.taxi,RoyalTaxi,Ildam Technologies,222632,3.45,address;email .uz;website .uz;package uz
+TRAVEL_AND_LOCAL,Путешествия и места,3,com.centrum.air.prod.release,Centrum Air,MyFreighter,182991,2.93,address
+TRAVEL_AND_LOCAL,Путешествия и места,4,com.hititcs.silkavia,Silk Avia,Silk Avia,115400,4.11,address
+TRAVEL_AND_LOCAL,Путешествия и места,5,com.avione.uz,Avione,Avione LLC,114913,4.27,address;email .uz;package uz
+TRAVEL_AND_LOCAL,Путешествия и места,6,uz.travel.my.uzb,MyUzbekistan,"""Uzbektelecom"" JSC",97971,4.17,address;website .uz;package uz
+TRAVEL_AND_LOCAL,Путешествия и места,7,uz.atlasmedia.med24,Med24-каталог клиник и врачей,Atlas Media Publishing,66458,4.22,address;email .uz;website .uz;package uz
+TRAVEL_AND_LOCAL,Путешествия и места,8,uz.uzinfocom.airport,UzAirports,UZBEKISTAN AIRPORTS,56098,4.42,address;package uz
+TRAVEL_AND_LOCAL,Путешествия и места,9,com.abbos123.Bronla,Bronla.com: Dacha bron qilish,Bronla LLC,50701,4.17,address;email .uz;website .uz
+TRAVEL_AND_LOCAL,Путешествия и места,10,currency.converter.moneta,"Конвертер валют, Курс доллара",ACME Apps,36060,4.83,address
+MAPS_AND_NAVIGATION,Карты и навигация,1,com.uznewmax.mytaxi,MyTaxi: такси и доставка,Newmax Technologies,1715740,4.83,address;email .uz;website .uz
+MAPS_AND_NAVIGATION,Карты и навигация,2,com.uznewmax.mytaxidriver,MyTaxi Driver для водителей,Newmax Technologies,223850,4.33,address;email .uz;website .uz
+MAPS_AND_NAVIGATION,Карты и навигация,3,uz.max.metrotashkent,Tashkent Metro,INLAB,162915,4.13,address;package uz
+MAPS_AND_NAVIGATION,Карты и навигация,4,com.pak.me.parkme,POYTAXT PARKING,PROMOBILITY,155341,2.57,address;email .uz
+MAPS_AND_NAVIGATION,Карты и навигация,5,uz.megasoft.megataxiuser,Mega Go - taksi va yetkazish,MegasoftUz,125520,4.44,address;package uz
+MAPS_AND_NAVIGATION,Карты и навигация,6,uz.spectreEnergy.uz,Spectre Energy,Al-huda,100267,4.83,address;website .uz;package uz
+MAPS_AND_NAVIGATION,Карты и навигация,7,uz.unical.misstaxi.user,Miss Taxi,Unical,38163,3.58,address;website .uz;package uz
+MAPS_AND_NAVIGATION,Карты и навигация,8,uz.intellektservis.TurboTaxi,TurboTaxi 1420,LLC Intellekt servis,32271,3.91,address;website .uz;package uz
+MAPS_AND_NAVIGATION,Карты и навигация,9,uz.goldtaksi,Gold Taxi: Такси и доставка,SupremeApp,25792,4.49,address;website .uz;package uz
+MAPS_AND_NAVIGATION,Карты и навигация,10,taximaster.tmtaxicaller.id3101,Metro Go: Taksi va Yetkazish,Metro Taxi Uzbekistan,20460,4.26,address;email .uz
+GAME_SIMULATION,Симуляторы,1,com.unity.ZeexCompany.UZBPARKING,UZB PARKING,Zeex Games,1360909,4.19,address;website .uz
+GAME_SIMULATION,Симуляторы,2,com.craftuz.taxitashkent,Taksi Toshkent: Mashina o'yini,CraftUz,846919,4.64,address
+MUSIC_AND_AUDIO,Музыка и аудио,1,uz.riitm,riitm,"""UNITEL"" LLC",1160192,4.54,address;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,2,uz.mobiuz.music,mobi music – Mobiuz,"ООО ""Universal Mobile Systems""",346813,4.49,address;website .uz;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,3,uz.uztelecom.music,My Music,"""Uzbektelecom"" JSC",200449,4.59,address;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,4,uz.player.album2025,O'zbek qo'shiqlar 2025,EscF12,107503,3.95,address;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,5,uz.player.uzqoshiqlar2026,O'zbek qo'shiqlar 2026,EscF12,41105,4.09,address;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,6,uz.ticketgo.app,TicketGO.uz,TicketGO,9349,4.12,address;website .uz;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,7,uz.player.uzqoshiqlar2026_2,O'zbek qo'shiqlari 2026,EscF12,5446,4.56,address;package uz
+MUSIC_AND_AUDIO,Музыка и аудио,8,uz.softbm.radiouzonline,Radio Uzbek | Радио Узбек UZB,Bustonov Mirzabek,3348,4.92,address;package uz
+PRODUCTIVITY,Работа,1,uz.adliya.plus,Adliya Plus,O‘zbekiston Respublikasi Adliya vazirligi,517675,4.16,address;email .uz;website .uz;package uz
+PRODUCTIVITY,Работа,2,uz.uzinfocom.bbit.bbat,BBAT (Davlat bog'cha),UZINFOCOM,295032,4.14,address;email .uz;package uz
+PRODUCTIVITY,Работа,3,ramazon.uz,Ramazon taqvimi 2026,Cout.uz,229626,4.45,address;package uz
+PRODUCTIVITY,Работа,4,com.turontelecom.app,Turon 365,Turon Telecom,148733,4.7,address;email .uz;website .uz
+PRODUCTIVITY,Работа,5,uz.uzinfocom.myargos,MyDX: Davlat xizmatchisi,Boshqaruv samaradorligi agentligi,144280,4.64,address;email .uz;website .uz;package uz
+PRODUCTIVITY,Работа,6,uz.datalab.verifix_hr,Verifix,Green White Solutions,142487,4.66,address;package uz
+PRODUCTIVITY,Работа,7,uz.infopro.mix.artel_air,Art Master,USSD Group,117047,3.62,address;package uz
+PRODUCTIVITY,Работа,8,uz.mehnat.mening_ishim,Mening Ishim,«YaMMT» IDAKni boshqarish direksiyasi,93588,3.08,address;website .uz;package uz
+PRODUCTIVITY,Работа,9,uz.telecom.suvniasra,Suvni Asra Inspektor,JSC Uzsuvtaminot,58908,3.45,address;package uz
+PRODUCTIVITY,Работа,10,uz.kunlikish.app,Kunlik Ish,Samandar Digital,54934,2.89,address;website .uz;package uz
+GAME_TRIVIA,Викторины,1,com.uzprog.tof,ҲА ёки ЙЎҚ,UzProg,1360425,4.23,address
+GAME_TRIVIA,Викторины,2,com.uzprog.million,МИЛЛИОН,UzProg,220307,3.73,address
+GAME_TRIVIA,Викторины,3,com.appsu.quizapp,Viktorina Uz  - Test savollari,S. U.,123987,4.29,address
+GAME_TRIVIA,Викторины,4,com.ziyostudio.viktorina,Islomiy Viktorina,Ziyo Studio,4912,5,address
+GAME_RACING,Гонки,1,com.tisoft.uzparkingunderground,SNG Car Parking,SNG GAMES,864443,3.93,address;website .uz
+GAME_RACING,Гонки,2,com.tisoft.uztrafficracing2,SNG TRAFFIC RACING,SNG GAMES,477422,4.07,address;website .uz
+GAME_RACING,Гонки,3,com.uic.uzbekcarsuic,Uzbek Cars UIC,"Entertainment, MChJ",173781,3.59,address;email .uz;website .uz
+GAME_RACING,Гонки,4,com.uzprog.uzbracing,UZB RACING,UzProg,58225,,address
+WEATHER,Погода,1,uz.supremeapp.obhavo,Ob-havo Uzbekistan 2027,SupremeApp,475516,4.55,address;website .uz;package uz
+WEATHER,Погода,2,uz.ikramov.obhavo,Kunlik ob-havo,ikramov.uz,325625,4.31,address;website .uz;package uz
+WEATHER,Погода,3,uz.osmon.osmon_uzbekiston_ob_havosi,Ob havo uz,Ibroxim_ku,9685,4.62,address;package uz
+VIDEO_PLAYERS,Видеоплееры и редакторы,1,uz.hilol.multfilm,Multfilmlar,Hilol Nashr nashriyoti,515871,4.57,address;package uz
+SPORTS,Спорт,1,com.dacc.mysportuz,MySport,"ГУП ""Центр  цифровизации и сертификации""",353461,3.75,address;website .uz
+SPORTS,Спорт,2,com.garantsoft.casl_fit,CaslFit,CaslFit,24620,4.51,address
+SPORTS,Спорт,3,com.bron24.bron24_android,Bron24 — Футбольные стадионы,Bron24,3408,3.62,address;email .uz;website .uz
+SPORTS,Спорт,4,uz.echipta.app,EChipta,Isxoqjon Axmedov,1391,4.56,address;package uz
+HOUSE_AND_HOME,Жилье и дом,1,uz.uysot.marketplace,Uysot - Рынок новостроек,Softex,155919,4.78,address;website .uz;package uz
+HOUSE_AND_HOME,Жилье и дом,2,com.uybozortvapp,UyBozorTV,NazirovApps,145607,4.73,address;website .uz
+HOUSE_AND_HOME,Жилье и дом,3,io.exadot.urbo,Urbo: квартиры и новостройки,Exadot LLC,31933,4.48,address;email .uz;website .uz
+HOUSE_AND_HOME,Жилье и дом,4,com.uy.savdo.mobile,Uy Savdo - Uzbekistan,AbrusDev,20234,3.45,address;website .uz
+HOUSE_AND_HOME,Жилье и дом,5,uz.rids.app,Rids: Купить квартиру Ташкент,A5Projects,9670,4.31,address;website .uz;package uz
+HOUSE_AND_HOME,Жилье и дом,6,com.shermuhammadbek.uyuz,Uy.uz,Yakubov Farxod,8021,3.5,address;website .uz
+HOUSE_AND_HOME,Жилье и дом,7,uz.uysofi.app,"UySofi: ijara, аренда квартир",UySofi LLC,5807,4.2,address;email .uz;website .uz;package uz
+BEAUTY,Красота,1,com.mcosmetic.app,M Cosmetic Узбекистан,SFERA VOSTOK,225177,4.19,address
+BEAUTY,Красота,2,uz.bloom.app,Bloom Beauty магазин косметики,Bloom Beauty Shop,56375,4.51,address;email .uz;website .uz;package uz
+GAME_ADVENTURE,Приключения,1,com.Marvarid.Shumtaka,Shumtaka: O'zbekcha o'yin,Marvarid ilovalari,142283,3.78,address
+EVENTS,Мероприятия,1,uz.fb.pensiya,Mening pensiyam,Pension Fund of the Republic of Uzbekistan,18403,4.05,address;email .uz;website .uz;package uz
+EVENTS,Мероприятия,2,uz.buxdu.notes,Mening qaydlarim,Ikhtiyor Yarashov,9783,4.21,address;website .uz;package uz
+GAME_BOARD,Настольные,1,com.github.movesense,Анализ Шахмат и Дебюты,MSchess,21904,4.5,address
+GAME_BOARD,Настольные,2,com.asilbek.shashka,Shashka,BATO,3555,4.09,address
+GAME_BOARD,Настольные,3,uz.damka.idrok,Damka — shashka o'yini,Biz Media,1551,4.33,address;website .uz;package uz
+GAME_PUZZLE,Головоломки,1,uz.xsoft.shashka,Шашки: Классическая игра,XMediaLab,5346,4.42,address;package uz
+GAME_PUZZLE,Головоломки,2,uz.ravshanbaxranov.a4pics1word,Rasmli so'z o'yin,Ravshan Baxranov,4628,4.23,address;package uz
+GAME_PUZZLE,Головоломки,3,com.uzprog.farqnitop,Farqni Top,UzProg,3136,,address
+GAME_PUZZLE,Головоломки,4,uz.eskishahar.app.bilimdon,Bilimdon IQ,Zufar Ibragimov,1310,3.88,address;package uz
+GAME_PUZZLE,Головоломки,5,uz.polat.xotira,Xotira,Mirzaliyev Po'lat,1178,,address;package uz
+ART_AND_DESIGN,Искусство и дизайн,1,uz.supremeapp.taklifnoma,Taklifnoma Yasash,SupremeApp,5629,4,address;website .uz;package uz
+ART_AND_DESIGN,Искусство и дизайн,2,uz.Mebel.app,Mebel,Maxkambek Saidmuratov,1072,,address;package uz

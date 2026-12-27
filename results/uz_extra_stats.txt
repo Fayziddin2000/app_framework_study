@@ -1,0 +1,61 @@
+n analysed 174 non-games 160
+Flutter: n=72 median uncompressed MB 76 (IQR 51-157); median minSdk 26.0, targetSdk 36.0; median installs 585,484
+Native: n=70 median uncompressed MB 53 (IQR 22-105); median minSdk 25.0, targetSdk 36.0; median installs 1,245,621
+installs >=5M: n=23 Flutter 6 (26%), Native 15 (65%), other 2
+installs 1M-5M: n=51 Flutter 19 (37%), Native 24 (47%), other 8
+installs 100K-1M: n=63 Flutter 32 (51%), Native 25 (40%), other 6
+installs <100K: n=23 Flutter 15 (65%), Native 6 (26%), other 2
+Mann-Whitney installs Flutter vs Native: U=1861, z=-2.69, p=0.0072
+Flutter apps with readable package list: 55
+  state management: flutter_bloc 43 (78%), provider 48 (87%), flutter_riverpod 5 (9%), riverpod 5 (9%), get 11 (20%)
+  networking: dio 45 (82%), http 52 (95%), retrofit 8 (15%)
+  local storage: shared_preferences 48 (87%), hive 13 (24%), hive_flutter 10 (18%), sqflite 9 (16%), drift 3 (5%), get_storage 9 (16%), flutter_secure_storage 30 (55%)
+  routing: go_router 23 (42%), auto_route 10 (18%), get 11 (20%)
+  DI: get_it 37 (67%), injectable 11 (20%)
+  firebase: firebase_core 50 (91%), firebase_messaging 49 (89%), firebase_crashlytics 35 (64%), firebase_analytics 31 (56%), firebase_remote_config 14 (25%)
+  maps: yandex_mapkit 14 (25%), yandex_maps_mapkit_lite 1 (2%), google_maps_flutter 6 (11%), flutter_map 9 (16%)
+  codegen/models: freezed_annotation 25 (45%), json_annotation 17 (31%), equatable 44 (80%)
+  any of bloc/provider/riverpod/getx: {'flutter_bloc': 43, 'provider': 48, 'flutter_riverpod': 5, 'get': 11}
+  median dart packages per app: 120
+multi-framework: [('uz.uzinfocom.airport', ['Flutter', 'Unity'])]
+CMP library tag: ['uz.dida.payme', 'uz.royal.taxi']
+RN expo: ['uz.bellissimo.app', 'uz.uzavtomotobelgi.avtoraqam'] ['com.apexorder', 'com.tarona_tv', 'uz.bellissimo.app', 'uz.comnet.tvcomstb', 'uz.my_meninguyim_beta', 'uz.uzavtomotobelgi.avtoraqam']
+web hybrid: [('com.axonlogic.uzrailway', ['capacitor.config.json']), ('com.centrum.air.prod.release', ['cordova plugins', 'cordova.js']), ('com.qalpampir.qalampir.uz', ['cordova plugins', 'cordova.js']), ('io.github.uzbekjon', ['cordova plugins', 'cordova.js']), ('com.uic.uzbekcarsuic', ['capacitor.config.json']), ('uz.meganet.uzmobile', ['cordova plugins', 'cordova.js']), ('uz.osonprava.app', ['capacitor.config.json'])]
+CMP apps: ['ge.space.app.uzbekistan', 'uz.dugonam.mobile', 'uz.muslim.islom.namoz', 'uz.uzinfocom.myid', 'uz.uzum.app', 'uz.uzum.tezkor']
+
+== framework by category (final, n=174)
+SHOPPING               n=10  F=5 N=4 CMP=1
+FOOD_AND_DRINK         n=10  F=6 RN=2 N=1 CMP=1
+TOOLS                  n=10  N=5 F=5
+HEALTH_AND_FITNESS     n=10  F=5 N=4 CMP=1
+LIFESTYLE              n=10  N=7 F=1 CMP=1 RN=1
+BOOKS_AND_REFERENCE    n=10  F=5 N=4 W=1
+ENTERTAINMENT          n=10  N=7 RN=2 F=1
+EDUCATION              n=10  F=7 N=2 W=1
+COMMUNICATION          n=10  N=8 W=1 F=1
+BUSINESS               n= 9  N=4 F=4 CMP=1
+AUTO_AND_VEHICLES      n= 9  F=5 N=3 RN=1
+TRAVEL_AND_LOCAL       n= 8  F=5 W=2 N=1
+FINANCE                n= 8  N=5 F=2 CMP=1
+MAPS_AND_NAVIGATION    n= 8  N=5 F=3
+PRODUCTIVITY           n= 8  F=5 N=3
+GAME_WORD              n= 7  U=7
+NEWS_AND_MAGAZINES     n= 3  W=1 N=1 F=1
+GAME_RACING            n= 3  U=2 W=1
+PARENTING              n= 3  F=2 N=1
+MEDICAL                n= 3  F=3
+MUSIC_AND_AUDIO        n= 3  N=3
+GAME_TRIVIA            n= 2  U=2
+EVENTS                 n= 2  N=1 F=1
+WEATHER                n= 2  F=1 N=1
+GAME_SIMULATION        n= 1  U=1
+BEAUTY                 n= 1  F=1
+VIDEO_PLAYERS          n= 1  F=1
+SOCIAL                 n= 1  F=1
+GAME_PUZZLE            n= 1  N=1
+HOUSE_AND_HOME         n= 1  F=1
+uz.egov.oneId True Flutter
+uz.soliq.mobile True Flutter
+uz.uzinfocom.mygov True Flutter
+ge.space.app.uzbekistan True Kotlin/Compose Multiplatform
+uz.uzinfocom.myid True Kotlin/Compose Multiplatform

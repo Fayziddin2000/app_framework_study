@@ -1,0 +1,146 @@
+package,label,apk,version_code,evidence
+fr.rvier.planetxt,Flutter,fr.rvier.planetxt_152.apk,153,- flutter@stable
+fr.onyx.lyon1,Flutter,fr.onyx.lyon1_2055.apk,2055,"- nix develop -c flutter build apk --release --split-per-abi --target-platform=""android-arm64"""
+com.lucao.limpazap,Flutter,com.lucao.limpazap_21.apk,21,- flutter@3.47.7
+org.worldlabourvalues.wlv_panel,Flutter,org.worldlabourvalues.wlv_panel_52.apk,53,- flutter@stable
+org.brightdv.boxbox,Flutter,org.brightdv.boxbox_42.apk,42,- .flutter/bin/flutter build apk --dart-define=cronetHttpNoPlay=true
+com.sidhant.einsteinriddle,Flutter,com.sidhant.einsteinriddle_52.apk,53,- flutter@stable
+dev.studybible,Flutter,dev.studybible_7062.apk,7063,- flutter@stable
+com.k.todo,Flutter,com.k.todo_14003.apk,14003,- flutter@stable
+com.fpuellen.simplyscored,Flutter,com.fpuellen.simplyscored_112.apk,113,"- flutter/bin/flutter build apk --release --split-per-abi --target-platform=""android-x64"""
+com.collotsspot.ensemble,Flutter,com.collotsspot.ensemble_572.apk,573,- flutter@stable
+org.framasoft.app,Flutter,org.framasoft.app_502.apk,603,- flutter@stable
+com.drbea.nawoliy,Flutter,com.drbea.nawoliy_72.apk,73,- flutter/bin/flutter build apk --release --split-per-abi --target-platform=android-x64
+org.eu.mumulhl.ciyue,Flutter,org.eu.mumulhl.ciyue_41103000.apk,41103000,- flutter@stable
+com.emberspark.wallet,Flutter,com.emberspark.wallet_15102.apk,15103,- .flutter/bin/flutter build apk --release --split-per-abi --target-platform=android-x64
+io.librehealth.mhbs.essential_care_for_every_baby,Flutter,io.librehealth.mhbs.essential_care_for_every_baby_1.apk,1,- flutter@2.2.3
+com.jiaqifeng.hacki,Flutter,com.jiaqifeng.hacki_3823.apk,3823,"- submodules/flutter/bin/flutter build apk --release --split-per-abi --target-platform=""android-arm64"""
+openfoodfacts.github.scrachx.openfood,Flutter,openfoodfacts.github.scrachx.openfood_1576.apk,1576,- flutter@stable
+com.anywherelan.awl,Flutter,com.anywherelan.awl_21000.apk,21000,- flutter@stable
+com.github.vauvenal5.yaga,Flutter,com.github.vauvenal5.yaga_102002.apk,102003,- flutter@stable
+com.enjoyingfoss.feeel,Flutter,com.enjoyingfoss.feeel_4241.apk,4241,- flutter@3.3.7
+com.game.asteroids_revenge,Godot,com.game.asteroids_revenge_100241.apk,100242,- Godot@4.5.1-stable
+app.pomodorot,Godot,app.pomodorot_232.apk,233,- Godot@4.6-stable
+net.ygingras.minutemaze,Godot,net.ygingras.minutemaze_201.apk,201,- Godot@4.3-stable
+com.ranger.blastoff,Godot,com.ranger.blastoff_100016.apk,100016,- Godot@4.2.2-stable
+org99managers.futsal_edition,Godot,org99managers.futsal_edition_24.apk,24,- Godot@ed1daf0bf001b61586d9930840f2f1394092c079
+com.game.plutonic,Godot,com.game.plutonic_72.apk,73,- Godot@4.6-stable
+com.simondalvai.pocketbroomball,Godot,com.simondalvai.pocketbroomball_100.apk,100,- Godot@3.6-stable
+org.xolatgames.burgers,Godot,org.xolatgames.burgers_7.apk,7,- Godot@4.6.3-stable
+net.canvoki.godot_dice_roller,Godot,net.canvoki.godot_dice_roller_10503.apk,10503,output: godot-dice-roller.apk
+io.gitlab.derjosef.jigsaw,Godot,io.gitlab.derjosef.jigsaw_10302.apk,10302,- build_tools/godot/platform/android/java/app/build.gradle
+com.github.normplum.silentshare,Godot,com.github.normplum.silentshare_10003.apk,10003,- Godot@4.6.1-stable
+studio.germaz.lorien,Godot,studio.germaz.lorien_6.apk,6,- Godot@4.3-stable
+com.towerillusion.abdal,Godot,com.towerillusion.abdal_1.apk,1,- Godot@5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88
+at.krixec.ied,Godot,at.krixec.ied_18.apk,18,- Godot@4.3-stable
+io.itch.pirate_solitaire,Godot,io.itch.pirate_solitaire_3.apk,3,- Godot@4.1.2-stable
+org.godotengine.editor.v3,Godot,org.godotengine.editor.v3_306035003.apk,306035003,- gradle generateGodotEditor
+nodomain.hoopdraw,Godot,nodomain.hoopdraw_1.apk,1,- Godot@4.4.1-stable
+org.quentin_bettoum.librememorygame,Godot,org.quentin_bettoum.librememorygame_9.apk,9,- Godot@4.5.1-stable
+org.sajeg.fallingblocks,Godot,org.sajeg.fallingblocks_16.apk,16,- Godot@6c814135b69d4e703956bacc2073b4b179ff5a00
+org.revengate.revengate,Godot,org.revengate.revengate_2001300.apk,2001300,- Godot@4.3-stable
+com.domivega.gps_car,Kotlin/Compose Multiplatform,com.domivega.gps_car_6.apk,6,subdir: composeApp
+com.shub39.dharmik.online,Kotlin/Compose Multiplatform,com.shub39.dharmik.online_2200.apk,2200,subdir: composeApp
+gizz.tapes.foss,Kotlin/Compose Multiplatform,gizz.tapes.foss_29941986.apk,29941986,- for d in build-logic androidApp composeApp networking networking-integration;
+dev.micr0.localmathy,Kotlin/Compose Multiplatform,dev.micr0.localmathy_12.apk,14,subdir: composeApp
+net.hilson.qrieux,Kotlin/Compose Multiplatform,net.hilson.qrieux_26.apk,26,subdir: composeApp
+org.tasks,Kotlin/Compose Multiplatform,org.tasks_151414.apk,151504,- composeApp
+zed.rainxch.githubstore,Kotlin/Compose Multiplatform,zed.rainxch.githubstore_21.apk,21,subdir: composeApp
+io.github.potsdam_pnp.initiative_tracker,Kotlin/Compose Multiplatform,io.github.potsdam_pnp.initiative_tracker_220.apk,220,subdir: composeApp
+io.ssttkkl.mahjongutils.app,Kotlin/Compose Multiplatform,io.ssttkkl.mahjongutils.app_10104.apk,10104,subdir: composeApp
+de.hexenwoche.audiolex,Kotlin/Compose Multiplatform,de.hexenwoche.audiolex_50.apk,50,subdir: composeApp
+com.dnfapps.arrmatey,Kotlin/Compose Multiplatform,com.dnfapps.arrmatey_44.apk,44,subdir: composeApp
+org.application.shikiapp,Kotlin/Compose Multiplatform,org.application.shikiapp_65.apk,65,- composeApp
+app.crossword.yourealwaysbe.forkyz,Kotlin/Compose Multiplatform,app.crossword.yourealwaysbe.forkyz_8800000.apk,8800000,- composeApp/src/jvmTest/resources/test.puz
+org.walks.gamecopilot,Kotlin/Compose Multiplatform,org.walks.gamecopilot_12.apk,12,subdir: composeApp
+io.github.kkoshin.muse,Kotlin/Compose Multiplatform,io.github.kkoshin.muse_7.apk,7,subdir: composeApp
+dev.bartuzen.qbitcontroller,Kotlin/Compose Multiplatform,dev.bartuzen.qbitcontroller_31.apk,31,subdir: composeApp
+org.openobservatory.ooniprobe,Kotlin/Compose Multiplatform,org.openobservatory.ooniprobe_402.apk,404,- composeApp/src/desktopMain
+top.kagg886.pmf,Kotlin/Compose Multiplatform,top.kagg886.pmf_188.apk,188,subdir: composeApp
+it.fast4x.riplay,Kotlin/Compose Multiplatform,it.fast4x.riplay_128.apk,129,- sed -i -e '/media3.cast/d' ../modules/aypcast/build.gradle.kts ../composeApp/build.gradle.kts
+me.knighthat.kreate,Kotlin/Compose Multiplatform,me.knighthat.kreate_144.apk,144,subdir: composeApp
+com.danhasting.radar,Native,com.danhasting.radar_9.apk,9,
+com.saad2134.dosezy,Native,com.saad2134.dosezy_39.apk,39,
+ca.asmat.foggymaps,Native,ca.asmat.foggymaps_21.apk,21,
+xyz.crucitti.friendalert,Native,xyz.crucitti.friendalert_3.apk,3,
+re.indigo.epistolaire,Native,re.indigo.epistolaire_8.apk,8,
+io.github.dergenaue.brownianparticles,Native,io.github.dergenaue.brownianparticles_1.apk,1,
+org.voidptr.swpieview,Native,org.voidptr.swpieview_15.apk,15,
+paper.loop2,Native,paper.loop2_32.apk,34,
+org.documentfoundation.libreoffice,Native,org.documentfoundation.libreoffice_135.apk,139,
+com.edward.studytracker,Native,com.edward.studytracker_7.apk,7,
+com.freerdp.afreerdp,Native,com.freerdp.afreerdp_3340103.apk,3350009,
+cc.sovellus.vrcaa,Native,cc.sovellus.vrcaa_300100.apk,300100,
+com.offlinecurrencyconverter.app,Native,com.offlinecurrencyconverter.app_12.apk,13,
+app.kotowski.keepsimalive.vanilla,Native,app.kotowski.keepsimalive.vanilla_1000001.apk,1000001,
+com.deedeedev.ytreader,Native,com.deedeedev.ytreader_8008.apk,8008,
+cc.zachy.pulse,Native,cc.zachy.pulse_258.apk,258,
+org.gateshipone.malp,Native,org.gateshipone.malp_43.apk,43,
+com.vadhod.apkextractor,Native,com.vadhod.apkextractor_5.apk,5,
+com.vectorlogic.blackjackcounter,Native,com.vectorlogic.blackjackcounter_11.apk,11,
+foss.cnugteren.nlweer,Native,foss.cnugteren.nlweer_20.apk,20,
+amirz.dngprocessor,Native,amirz.dngprocessor_5.apk,5,
+org.projectmaxs.module.misc,Native,org.projectmaxs.module.misc_2000506627.apk,2000506627,
+com.seca.messages,Native,com.seca.messages_15.apk,15,
+com.android.xrayfa,Native,com.android.xrayfa_38002.apk,38004,
+xyz.zedler.patrick.grocy,Native,xyz.zedler.patrick.grocy_64.apk,64,
+in.blogspot.anselmbros.torchie,Native,in.blogspot.anselmbros.torchie_34.apk,34,
+com.antoinelabpixel.boxingclock,Native,com.antoinelabpixel.boxingclock_8.apk,9,
+vadimerenkov.autasker,Native,vadimerenkov.autasker_6.apk,6,
+com.divinelink.scenepeek,Native,com.divinelink.scenepeek_69.apk,69,
+io.github.jeffin_v.apiflow,Native,io.github.jeffin_v.apiflow_5.apk,5,
+com.omiyawaki.osrswiki,Native,com.omiyawaki.osrswiki_76.apk,76,
+io.github.mrjohn6774.skypulse,Native,io.github.mrjohn6774.skypulse_1.apk,1,
+cz.mts.phone,Native,cz.mts.phone_1203.apk,1203,
+com.bily,Native,com.bily_16.apk,16,
+com.rbn.qtsettings,Native,com.rbn.qtsettings_14.apk,14,
+org.bombusmod,Native,org.bombusmod_1430.apk,1430,
+com.ammar.wallflow.plus,Native,com.ammar.wallflow.plus_2104.apk,2104,
+com.jpwolfso.privdnsqt,Native,com.jpwolfso.privdnsqt_6.apk,6,
+com.a10miaomiao.bilimiao,Native,com.a10miaomiao.bilimiao_124.apk,125,
+com.arsvechkarev.vault,Native,com.arsvechkarev.vault_5.apk,5,
+raffarti.simpleadvancedmetronome,Qt,raffarti.simpleadvancedmetronome_2.apk,2,"ANDROIDDEPLOYQT_OPTS=""--release"" SDK=$$SDK$$"
+is.xyz.vcmi,Qt,is.xyz.vcmi_17501.apk,17502,- cmake --preset android-conan-ninja-release -D ANDROIDDEPLOYQT_OPTIONS=
+net.sourceforge.kid3,Qt,net.sourceforge.kid3_39.apk,39,- sed -i -e 's/\(set(QT_ANDROID_APP_VERSION_CODE\) .*/\1 $$VERCODE$$)/' CMakeLists.txt
+net.drawpile,Qt,net.drawpile_2030199002.apk,2030199004,- QT_ANDROID_PACKAGE_MODE=release cmake --build buildandroid-x86_64-release
+priv.wh201906.serialtest,Qt,priv.wh201906.serialtest_35.apk,35,- ../build-qt/qt5/bin/androiddeployqt --release --output android-build/ --input
+io.evcc.android,React Native,io.evcc.android_54.apk,55,- node_modules/react-native-launch-arguments/android/build.gradle
+com.spix.app.foss,React Native,com.spix.app.foss_110702.apk,110704,- sed -i '/jvmToolchain/s/17/21/' node_modules/@react-native/gradle-plugin/*/build.gradle.kts
+com.czy0729.bangumi,React Native,com.czy0729.bangumi_70701.apk,70701,- react-native-reanimated@2.3.0
+com.databag,React Native,com.databag_1021003.apk,1021004,- app/mobile/node_modules/react-native/sdks/hermesc/win64-bin/*
+io.loopstring.readme,React Native,io.loopstring.readme_82.apk,84,"- printf '\nreadmeHermesc=%s\nreactNativeArchitectures=x86_64\n' ""$HERMESC"""
+de.php_tech.piggybudget,React Native,de.php_tech.piggybudget_25.apk,25,- truncate -s 0 ../../node_modules/react-native/local-cli/server/util/external/xsel
+com.atop,React Native,com.atop_1.apk,1,../../node_modules/@react-native-community/cli/build/commands/server/external/xsel
+space.mirlo.mobile,React Native,space.mirlo.mobile_100062.apk,100063,- sed -i -e '/jvmToolchain\|JavaVersion/s/17/21/' node_modules/@react-native/gradle-plugin/*/build.gradle.kts
+com.phyrexianarena.app,React Native,com.phyrexianarena.app_90302.apk,90302,- expo/node_modules/@react-native-async-storage/async-storage/android/build.gradle
+com.siddarthkay.nullpointer,React Native,com.siddarthkay.nullpointer_9.apk,9,- node_modules/react-native-screens/android/build.gradle
+dev.djara.wafrn_rn,React Native,dev.djara.wafrn_rn_10180042.apk,10180042,- node_modules/react-native-safe-area-context/android/build.gradle
+com.streetwriters.notesnook,React Native,com.streetwriters.notesnook_15593.apk,15594,- sed -i -e 's|false|true|g' react-native.config.js
+io.suvam.dhaaga.lite,React Native,io.suvam.dhaaga.lite_40.apk,40,- npm install @react-native-community/cli@20.0.2 @react-native/metro-config@0.82.1
+com.rootmyandroid,React Native,com.rootmyandroid_20261219.apk,20261224,- mkdir -p apps/android/node_modules/@react-native
+net.aliasvault.app,React Native,net.aliasvault.app_3200900.apk,3301900,- sed -i '/jvmToolchain/s/17/21/' ../../node_modules/@react-native/gradle-plugin/*/build.gradle.kts
+com.marlinid.marlin,React Native,com.marlinid.marlin_112.apk,112,- node_modules/@react-native-masked-view/masked-view/android/build.gradle
+com.alovoa.expo,React Native,com.alovoa.expo_50.apk,50,- sed -i '/jvmToolchain/s/17/21/' node_modules/@react-native/gradle-plugin/*/build.gradle.kts
+com.co3,React Native,com.co3_212.apk,214,- sed -i '/jvmToolchain\|JavaVersion/s/17/21/' node_modules/@react-native/gradle-plugin/*/build.gradle.kts
+de.democracydeutschland.app,React Native,de.democracydeutschland.app_103580.apk,103580,- sed -i '/jvmToolchain/s/17/21/' node_modules/@react-native/gradle-plugin/*/build.gradle.kts
+com.xrcbapp,React Native,com.xrcbapp_22.apk,22,- XrcbApp/node_modules/react-native/android/
+com.mooneva.app,Web hybrid (Cordova/Ionic/Capacitor),com.mooneva.app_28.apk,28,- npx cap sync android
+io.jozo.prayerbook,Web hybrid (Cordova/Ionic/Capacitor),io.jozo.prayerbook_27.apk,27,- npx cap sync android
+com.iTrack.app,Web hybrid (Cordova/Ionic/Capacitor),com.iTrack.app_1.apk,1,- npx cap sync android
+io.github.nyxar77.pulse,Web hybrid (Cordova/Ionic/Capacitor),io.github.nyxar77.pulse_6.apk,6,- node_modules/@capacitor/cli/assets/capacitor-cordova-android-plugins.tar.gz
+ar.kevinroberts.nicotind,Web hybrid (Cordova/Ionic/Capacitor),ar.kevinroberts.nicotind_8147.apk,8149,- bunx cap sync android
+com.gurkenwerfer.calyx,Web hybrid (Cordova/Ionic/Capacitor),com.gurkenwerfer.calyx_7.apk,7,- node_modules/@capacitor/cli/assets/capacitor-cordova-android-plugins.tar.gz
+xyz.blorpblorp.app,Web hybrid (Cordova/Ionic/Capacitor),xyz.blorpblorp.app_1779223086.apk,1779223086,- npx cap sync android --deployment
+app.vger.voyager,Web hybrid (Cordova/Ionic/Capacitor),app.vger.voyager_988.apk,988,- npx cap sync android --deployment
+org.outline.android.client,Web hybrid (Cordova/Ionic/Capacitor),org.outline.android.client_56.apk,56,output: client/capacitor/android/app/build/outputs/apk/release/*.apk
+de.huepping.wortmuehle,Web hybrid (Cordova/Ionic/Capacitor),de.huepping.wortmuehle_5.apk,5,- npx cap sync android
+solar.orrery.android,Web hybrid (Cordova/Ionic/Capacitor),solar.orrery.android_789.apk,789,- pnpm exec cap sync android
+com.degeder.yam,Web hybrid (Cordova/Ionic/Capacitor),com.degeder.yam_11.apk,11,- npx cap sync android --deployment
+org.mapcomplete,Web hybrid (Cordova/Ionic/Capacitor),org.mapcomplete_2459.apk,2459,- '@capacitor'
+xyz.cmcdaniel.localcrop,Web hybrid (Cordova/Ionic/Capacitor),xyz.cmcdaniel.localcrop_4.apk,4,- npx cap sync android
+ch.gassenarbeit.bern.your.rights,Web hybrid (Cordova/Ionic/Capacitor),ch.gassenarbeit.bern.your.rights_203.apk,203,subdir: src-cordova/platforms/android/app
+com.jellodog.chat,Web hybrid (Cordova/Ionic/Capacitor),com.jellodog.chat_16.apk,16,- find node_modules -mindepth 1 -maxdepth 1 ! -name '@capacitor' -exec rm -rf
+com.al.countforme,Web hybrid (Cordova/Ionic/Capacitor),com.al.countforme_7.apk,7,- npx cap sync android
+com.lalumo.app,Web hybrid (Cordova/Ionic/Capacitor),com.lalumo.app_44.apk,44,- mkdir -p android/app/capacitor-cordova-android-plugins
+cc.fishese.divelog,Web hybrid (Cordova/Ionic/Capacitor),cc.fishese.divelog_34.apk,34,- node_modules/@capacitor/cli/assets/capacitor-cordova-android-plugins.tar.gz
+com.flasskamp.subz,Web hybrid (Cordova/Ionic/Capacitor),com.flasskamp.subz_4.apk,4,- npm install -g @ionic/cli

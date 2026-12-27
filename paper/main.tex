@@ -1,0 +1,586 @@
+\documentclass[10pt,a4paper]{article}
+% First draft. Before submission, move the text into the target journal's
+% template (IEEE Access, PeerJ CS or MDPI) and check every number against
+% the files in results/ (see the "Source" comments next to each table).
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\tool}{\texttt{fwscan}}
+
+\title{Flutter on a Par with Native: An APK-Level Study of Development
+Framework Adoption among Uzbek-Made Android Apps}
+
+\author{Fayziddin Buriyev\thanks{Independent researcher, Uzbekistan
+(B.Sc.\ Computer Engineering, Karshi State Technical University, 2025).
+E-mail: \todo{e-mail}. ORCID: \todo{ORCID iD}.}}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+% =====================================================================
+\begin{abstract}
+Cross-platform frameworks such as Flutter and React Native promise one
+code base for Android and iOS, but how widely they are used outside the
+large app markets studied so far is unknown. We present an APK-level
+study of the Android apps made in Uzbekistan, a fast-growing Central
+Asian app market that has not been studied before. We collected 8{,}316
+Google Play apps visible in Uzbekistan through 317 search queries,
+identified 1{,}131 apps whose developer is located in Uzbekistan, and
+analysed the ten most-installed Uzbek-made apps of every Google Play
+category. To decide which framework built an app, we developed
+\tool{}, a lightweight static detector that reads APK packaging
+signals, and validated it on 145 F-Droid apps whose framework is known
+from their build recipes (accuracy 0.945, macro-F1 0.958; Flutter,
+React Native, Godot, Qt and web-hybrid apps were all detected without
+error). Every APK obtained from a third-party mirror was checked against
+its signing certificate and the Google Play source stamp before use.
+Among 160 non-game apps, Flutter (45.0\%, 95\% CI 37--53\%) is used as
+often as native Android development (43.8\%), far above the roughly
+15\% share of \emph{all} cross-platform frameworks reported for Google
+Play in earlier work. Weighted by installs, however, native development
+still dominates (54.3\% against 31.6\%): Flutter apps have significantly
+fewer installs than native ones (Mann--Whitney $p=0.007$), and the
+largest banking and marketplace apps are native or built with Kotlin
+Multiplatform. Flutter apps rely on a strikingly uniform library stack
+(Firebase, BLoC, Dio, get\_it), and 24\% of them are compiled with code
+obfuscation. We release the detector, the app list and all scripts.
+\end{abstract}
+
+\noindent\textbf{Keywords:} cross-platform development, Flutter, React
+Native, Android, mobile apps, empirical study, static analysis, Uzbekistan
+
+% =====================================================================
+\section{Introduction}
+
+Mobile apps are now the main channel through which banks, government
+services, shops and media reach their users. Building the same app twice,
+in Kotlin for Android and in Swift for iOS, is expensive, and
+cross-platform frameworks such as Flutter, React Native, .NET MAUI and,
+more recently, Kotlin/Compose Multiplatform offer to share one code base
+between both platforms. Whether these frameworks are worth their cost in
+performance and platform integration has been debated for a decade
+\cite{biornhansen2020performance}, and developers and companies need
+evidence about what the industry actually uses.
+
+The largest app-store study so far analysed 661{,}705 Google Play apps
+collected around 2020 and found that about 15\% of them were built with a
+cross-platform framework \cite{biornhansen2022playstore}. Since then the
+landscape has changed: Flutter has matured, React Native moved to a new
+architecture, Xamarin was replaced by .NET MAUI, and Compose
+Multiplatform became stable. Moreover, existing studies sample the global
+market, which is dominated by apps from North America, Europe and East
+Asia. Little is known about emerging app markets, where development
+teams are smaller and the cost of two native code bases weighs more.
+
+Uzbekistan is such a market. Its digital economy has grown quickly in
+recent years: government services, banking, payments, retail and
+transport have moved to mobile apps, several of which now report more
+than ten million installs on Google Play. A local software industry has
+formed around these apps: by the start of 2024 the IT Park technology
+park had 1{,}652 resident companies with over 26{,}000 employees, which
+delivered services worth \$1.0~billion in 2023, \$344~million of it
+exported \cite{itpark2023results}. This makes Uzbekistan a useful case for
+asking how an emerging market builds its mobile apps.
+
+We study this question at the level of the app package (APK). Our
+research questions are:
+
+\begin{description}
+\item[RQ1] How accurately can the development framework of an Android
+app be detected from its APK alone?
+\item[RQ2] Which development frameworks do the most popular Uzbek-made
+Android apps use, and how does this compare with the global market?
+\item[RQ3] Does framework choice differ by app category and by app
+popularity?
+\item[RQ4] Which libraries do Uzbek Flutter apps use?
+\end{description}
+
+Our contributions are:
+\begin{enumerate}
+\item \tool{}, an open static detector for 11 framework families that
+records every signal behind its decision, validated on 145 apps with
+known ground truth (RQ1);
+\item a reproducible method to sample the apps of one country from
+Google Play, including a rule for identifying the developer's country
+and a signature-based integrity check for APKs taken from third-party
+mirrors;
+\item the first measurement of framework adoption in the Uzbek app
+market (RQ2, RQ3) and of the library stack of its Flutter apps (RQ4);
+\item a public data set and replication package.
+\end{enumerate}
+
+% =====================================================================
+\section{Background and Related Work}
+\label{sec:background}
+
+\subsection{How frameworks shape an APK}
+
+Each framework leaves characteristic files in the APK, because it has to
+ship its runtime and the app code in its own format:
+
+\begin{itemize}
+\item \textbf{Flutter} compiles Dart code ahead of time into a native
+library \texttt{libapp.so} and ships the engine as
+\texttt{libflutter.so}; assets are stored under
+\texttt{assets/flutter\_assets/}. A debug build ships a kernel snapshot
+(\texttt{kernel\_blob.bin}) instead of \texttt{libapp.so}. Because Dart
+library URIs (\texttt{package:name/\ldots}) remain in the AOT snapshot
+unless the app is built with \texttt{--obfuscate}, the packages an app
+uses can be read from \texttt{libapp.so}.
+\item \textbf{React Native} ships a JavaScript bundle
+(\texttt{assets/index.android.bundle}), its bridge library
+(\texttt{libreactnativejni.so}, or \texttt{libreactnative.so} in the new
+architecture) and usually the Hermes engine (\texttt{libhermes.so}).
+\item \textbf{.NET (Xamarin/MAUI)} ships the Mono runtime
+(\texttt{libmonodroid.so}, \texttt{libmonosgen-2.0.so}) and the managed
+assemblies.
+\item \textbf{Game engines} ship their runtime: \texttt{libunity.so},
+\texttt{libUE4.so}, \texttt{libgodot\_android.so}, \texttt{libcocos*.so}.
+\item \textbf{Web hybrids} (Cordova, Ionic, Capacitor) ship a web app
+under \texttt{assets/www/} or \texttt{assets/public/} together with
+\texttt{cordova.js} or \texttt{capacitor.config.json}.
+\item \textbf{Kotlin/Compose Multiplatform} compiles shared Kotlin code
+into ordinary DEX bytecode; on Android it is visible only through
+Compose Multiplatform resources under \texttt{assets/composeResources/}.
+\end{itemize}
+
+\subsection{Related work}
+
+Bi{\o}rn-Hansen et al.\ quantified the use of 13 cross-platform
+frameworks in 661{,}705 Google Play apps and found that cross-platform
+apps made up about 15\% of their data set \cite{biornhansen2022playstore}.
+The same group showed experimentally that cross-platform frameworks can
+add performance overhead compared with native Android, although some
+frameworks match native on certain metrics
+\cite{biornhansen2020performance}. Zeier identified frameworks in Android
+apps from binary code function similarity, using 524 labelled apps, and
+studied the effect of obfuscation \cite{zeier2024frameworks}. A study of
+apps distributed through Telegram found Flutter in 39.0\% of these
+underground apps, against 4.88\% in regular apps \cite{telegram2024underground}.
+A recent survey of mobile app analysis lists cross-platform packaging
+(Dart code compiled into \texttt{libapp.so}, JavaScript bundles run by a
+bridge) as one of the main obstacles to analysing modern apps, and cites
+React Native in 14 of the top 100 Google Play apps \cite{wu2026appanalysis}.
+Dart ahead-of-time snapshots are hard to decompile, which is why
+practitioner guides treat Flutter apps as a separate reverse-engineering
+case \cite{owasp2024mastgflutter}.
+
+Other work studies frameworks from the developer side. Jo\v{s}t and
+Taneski compare cross-platform frameworks using developer surveys,
+community activity and market-adoption data
+\cite{jost2025crossplatform}. Wambua analyses
+Flutter questions on Stack Overflow from 2019 to 2023 and finds state
+management, widgets, navigation, packages and persistence to be the main
+topics \cite{wambua2024flutter}. Ilovan compares the software quality of
+Flutter, React Native and Kotlin Multiplatform apps with native Android
+and iOS baselines \cite{ilovan2026quality}. These studies describe what
+developers prefer or how frameworks perform; they do not measure which
+frameworks shipped apps actually use in a given market.
+
+\todo{Optional before submission: a systematic search in Scopus and Web
+of Science (needs institutional access) with ("cross-platform" OR Flutter
+OR "React Native") AND (Android OR mobile) AND (empirical OR "app store"),
+2021--2026.}
+
+To the best of our knowledge, no study has measured framework adoption
+for a single emerging national app market, linked it to app popularity,
+or analysed the library stack of Flutter apps in the wild.
+
+% =====================================================================
+\section{Method}
+\label{sec:method}
+
+\subsection{The detector}
+
+\tool{} is a Python program that reads an APK, a set of split APKs, or an
+\texttt{.xapk} bundle as ZIP archives without installing or running the
+app. For every archive entry it tests the rules of
+Section~\ref{sec:background}; a framework is detected when any of its
+signals is present. When several frameworks match (for example, a
+Flutter app embedding a Unity view), a fixed precedence order picks the
+main framework and all matches are kept. Apps with no framework signal
+are labelled \emph{Native}.
+
+Two refinements proved necessary. First, Compose Multiplatform resources
+also come with third-party libraries (an advertising SDK in one of our
+pilot apps). \tool{} therefore counts Compose Multiplatform as the app's
+framework only when a resource namespace belongs to the app itself: it
+contains \texttt{composeapp}, or shares a non-generic token with the
+package name (\texttt{uz.uzum.ui} in \texttt{uz.uzum.app}); otherwise the
+app keeps its other label and is tagged as using a Compose Multiplatform
+library. Second, for Flutter apps \tool{} extracts the Dart package names
+from \texttt{libapp.so} and flags an app as \emph{likely obfuscated} when
+fewer than eight package names remain, which happens when it is built
+with \texttt{--obfuscate}. Package metadata (name, version, SDK levels)
+are read with \texttt{aapt2}.
+
+\subsection{Ground truth and validation (RQ1)}
+
+F-Droid builds every app from source, and its build recipes
+\cite{fdroiddata} show how: Flutter apps use the \texttt{flutter} source
+library, React Native apps install \texttt{react-native} with npm, and so
+on. We labelled the latest build of 5{,}123 active F-Droid apps with
+rules over the recipe text and drew a stratified random sample (seed 1)
+of 20 apps per framework and 40 native apps, 145 apps in total (only five
+Qt apps existed). We downloaded the newest arm64 or universal APK of each
+app, ran \tool{}, and computed precision, recall and F1 per class. Every
+disagreement was checked by hand against the app's source repository.
+
+\subsection{Sampling Uzbek-made apps}
+
+Google Play offers no list of the apps of a country, and its public top
+charts are no longer available per category on the web. We therefore
+sampled in three steps.
+
+\paragraph{Search.} We issued 317 queries covering twelve areas
+(finance, government, transport, shopping, food, communication,
+education, health, media, lifestyle, business, games) in Uzbek, Russian
+and English, including the names of local brands, against the Uzbek
+Google Play store (country \texttt{uz}), each with Russian and Uzbek
+interface language. The 639 searches returned 8{,}527 distinct apps; the
+details pages of 8{,}316 of them could be read with the
+google-play-scraper client \cite{gplayscraper} (collected on 26--27
+December 2026).
+
+\paragraph{Developer country.} An app counts as \emph{Uzbek-made} when the
+developer address shown on Google Play is in Uzbekistan. When no address
+is given, a \texttt{.uz} e-mail address or website, or an
+\texttt{uz.}-prefixed package name, is accepted instead. When an address
+is given and lies elsewhere, the app is excluded even if its package name
+or website suggests Uzbekistan: such apps target the Uzbek market but are
+developed abroad (for example, a classifieds app published by a company
+in Almaty under an \texttt{uz.} package). This yields 1{,}131 Uzbek-made
+apps, 848 of them with at least 1{,}000 installs, in 35 categories.
+
+\paragraph{Top ten per category.} Within each Google Play category we
+ranked the Uzbek-made apps by the exact install count that Google Play
+reports and kept the ten most-installed apps (fewer where a category had
+fewer apps), 243 apps in total.
+
+\subsection{Obtaining and verifying APKs}
+
+We downloaded the newest version of each app from the APKPure mirror
+using \texttt{apkeep} \cite{apkeep}. Because third-party mirrors have
+distributed modified apps in the past, every download had to pass four
+checks before use: (1) \texttt{apksigner} verifies the signatures of the
+base APK and all splits; (2) all splits are signed with the base APK's
+certificate; (3) where a copy installed from Google Play on our test
+phone was available, its signing certificate is identical; and (4) we
+recorded the Google Play source stamp, which marks files distributed by
+Google Play. No APK failed a check. 170 of the 243 apps could be
+obtained this way, with 8.8 split APKs per app on average; 167 of them
+carried the Google Play source stamp, all issued by the same stamp
+certificate, and for all 17 apps that were also installed on our phone the
+certificates matched. Four further apps not available on APKPure were
+taken from the phone, giving \textbf{174 analysed apps} (160 non-game
+apps and 14 games). The remaining 69 apps were not available.
+
+\subsection{Analysis}
+
+We report shares with 95\% Wilson score intervals \cite{wilson1927}, and
+also weight non-game apps by their install counts. We compare the install
+counts of Flutter and native apps with a two-sided Mann--Whitney U test
+\cite{mannwhitney1947}. Library usage is reported for Flutter apps whose
+package list is readable (not obfuscated, not a debug build).
+
+% =====================================================================
+\section{Results}
+
+\subsection{RQ1: Detection accuracy}
+
+Table~\ref{tab:accuracy} shows the results on the F-Droid sample.
+\tool{} classified all Flutter, React Native, Godot, Qt and web-hybrid
+apps correctly. Overall accuracy is 0.945 and macro-F1 0.958. All eight
+disagreements involve Kotlin/Compose Multiplatform:
+
+\begin{itemize}
+\item Five apps labelled \emph{native} by our recipe rules were detected
+as Compose Multiplatform. Each ships its own
+\texttt{composeResources} folder, and for three of them the source
+repository confirms the Compose Multiplatform plugin. Here the
+\emph{label} is wrong, not the detector; correcting these three raises
+accuracy to 0.966.
+\item Three Kotlin Multiplatform apps without Compose resources were
+detected as native. Their shared Kotlin code compiles to ordinary DEX
+and cannot be distinguished from a native Kotlin app by packaging. This
+is an inherent limit of packaging-based detection.
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{Detection accuracy of \tool{} on 145 F-Droid apps.
+Source: \texttt{results/accuracy.md}.}
+\label{tab:accuracy}
+\begin{tabular}{lrrrr}
+\toprule
+Framework (ground truth) & Apps & Precision & Recall & F1 \\
+\midrule
+Flutter & 20 & 1.000 & 1.000 & 1.000 \\
+React Native & 20 & 1.000 & 1.000 & 1.000 \\
+Web hybrid (Cordova/Ionic/Capacitor) & 20 & 1.000 & 1.000 & 1.000 \\
+Godot & 20 & 1.000 & 1.000 & 1.000 \\
+Qt & 5 & 1.000 & 1.000 & 1.000 \\
+Kotlin/Compose Multiplatform & 20 & 0.773 & 0.850 & 0.810 \\
+Native & 40 & 0.921 & 0.875 & 0.897 \\
+\midrule
+\multicolumn{5}{l}{Accuracy 0.945; macro-F1 0.958} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ2: Frameworks of Uzbek-made apps}
+
+Table~\ref{tab:frameworks} summarises the 174 analysed apps. Among
+non-game apps, \textbf{Flutter (45.0\%) is used as often as native
+Android development (43.8\%)}; the confidence intervals overlap almost
+completely. React Native, web hybrids and Compose Multiplatform each
+account for about 4\%. Games are a separate world: 12 of 14 use Unity.
+
+For comparison, Bi{\o}rn-Hansen et al.\ found that \emph{all}
+cross-platform frameworks together accounted for about 15\% of Google
+Play apps around 2020 \cite{biornhansen2022playstore}. Even allowing for
+the different time and sampling (their sample was not limited to popular
+apps), Flutter alone is about three times as common among popular Uzbek
+apps as all cross-platform frameworks were globally.
+
+\begin{table}[t]
+\centering
+\caption{Frameworks of the top-10 Uzbek-made apps per category (95\%
+Wilson intervals). Source: \texttt{results/uz\_frameworks.md}.}
+\label{tab:frameworks}
+\begin{tabular}{lrrl}
+\toprule
+Framework & Apps & \% & 95\% CI \\
+\midrule
+\multicolumn{4}{l}{\emph{Non-game apps} ($n=160$)} \\
+Flutter & 72 & 45.0 & 37--53 \\
+Native (Kotlin/Java) & 70 & 43.8 & 36--51 \\
+Kotlin/Compose Multiplatform & 6 & 3.8 & 2--8 \\
+Web hybrid (Cordova/Ionic/Capacitor) & 6 & 3.8 & 2--8 \\
+React Native & 6 & 3.8 & 2--8 \\
+\midrule
+\multicolumn{4}{l}{\emph{Games} ($n=14$)} \\
+Unity & 12 & 85.7 & 60--96 \\
+Native & 1 & 7.1 & 1--31 \\
+Web hybrid & 1 & 7.1 & 1--31 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ3: Category and popularity}
+
+\paragraph{Popularity.} The picture changes when apps are weighted by
+installs (Table~\ref{tab:installs}). Native apps account for 54.3\% of
+the installs of non-game apps and Flutter apps for 31.6\%. Kotlin/Compose
+Multiplatform, used by only six apps, accounts for 11.3\% because it is
+used by some of the largest apps (the Uzum marketplace and delivery apps,
+the MyID identity app and TBC Bank). Flutter apps have significantly
+fewer installs than native apps (median 585{,}484 against 1{,}245{,}621;
+Mann--Whitney $U=1861$, $z=-2.69$, $p=0.007$). The share of Flutter falls
+steadily with popularity: from 65\% of apps with fewer than 100{,}000
+installs to 26\% of apps with at least five million.
+
+\begin{table}[t]
+\centering
+\caption{Framework by install band, non-game apps.
+Source: \texttt{results/uz\_extra\_stats.txt}.}
+\label{tab:installs}
+\begin{tabular}{lrrrr}
+\toprule
+Installs & Apps & Flutter & Native & Other \\
+\midrule
+$\geq$ 5M & 23 & 6 (26\%) & 15 (65\%) & 2 \\
+1M--5M & 51 & 19 (37\%) & 24 (47\%) & 8 \\
+100K--1M & 63 & 32 (51\%) & 25 (40\%) & 6 \\
+$<$ 100K & 23 & 15 (65\%) & 6 (26\%) & 2 \\
+\midrule
+\multicolumn{5}{l}{Share of installs: Native 54.3\%, Flutter 31.6\%,
+Compose MP 11.3\%, web 1.7\%, RN 1.1\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Category.} Table~\ref{tab:category} lists the categories with
+at least eight analysed apps. Flutter leads in education (7 of 10), food
+and drink (6 of 10), travel (5 of 8) and productivity (5 of 8), and all
+three medical apps use it. Native development leads in communication (8
+of 10, mostly telecom operators), lifestyle and entertainment (7 of 10
+each), finance and maps (5 of 8 each). The three main government service
+apps (OneID, MyGov and the tax service Soliq) are all Flutter apps.
+
+\begin{table}[t]
+\centering
+\caption{Framework by Google Play category (categories with at least
+eight analysed apps). F = Flutter, N = native, RN = React Native,
+CMP = Compose Multiplatform, W = web hybrid.
+Source: \texttt{results/uz\_extra\_stats.txt}.}
+\label{tab:category}
+\begin{tabular}{lrrrrrr}
+\toprule
+Category & Apps & F & N & RN & CMP & W \\
+\midrule
+Education & 10 & 7 & 2 & -- & -- & 1 \\
+Food \& drink & 10 & 6 & 1 & 2 & 1 & -- \\
+Shopping & 10 & 5 & 4 & -- & 1 & -- \\
+Health \& fitness & 10 & 5 & 4 & -- & 1 & -- \\
+Tools & 10 & 5 & 5 & -- & -- & -- \\
+Books \& reference & 10 & 5 & 4 & -- & -- & 1 \\
+Lifestyle & 10 & 1 & 7 & 1 & 1 & -- \\
+Entertainment & 10 & 1 & 7 & 2 & -- & -- \\
+Communication & 10 & 1 & 8 & -- & -- & 1 \\
+Business & 9 & 4 & 4 & -- & 1 & -- \\
+Auto \& vehicles & 9 & 5 & 3 & 1 & -- & -- \\
+Travel \& local & 8 & 5 & 1 & -- & -- & 2 \\
+Finance & 8 & 2 & 5 & -- & 1 & -- \\
+Maps \& navigation & 8 & 3 & 5 & -- & -- & -- \\
+Productivity & 8 & 5 & 3 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Size.} Flutter apps are larger than native ones (median 76 MB
+against 53 MB uncompressed), consistent with the engine they ship.
+Minimum and target SDK levels hardly differ (median minSdk 26 against 25;
+targetSdk 36 for both).
+
+\subsection{RQ4: Libraries of Flutter apps}
+
+The package list was readable for 55 of the 72 Flutter apps; 17 (24\%)
+were built with \texttt{--obfuscate}, among them several government and
+payment apps. The median app ships 120 Dart packages (including
+transitive dependencies). Table~\ref{tab:libs} shows a strikingly uniform
+stack: Firebase (91\%, mostly for push notifications), BLoC for state
+management (43 apps, 78\%), Dio for networking (82\%), \texttt{get\_it} for
+dependency injection (67\%), and \texttt{flutter\_secure\_storage} (55\%).
+Riverpod, popular in community surveys, appears in only 9\% of the apps.
+A quarter of the apps embed Yandex MapKit, against 11\% for Google Maps,
+reflecting the regional map provider.
+
+Because a compiled app contains its transitive dependencies, raw package
+counts overstate some libraries. \texttt{provider} is found in 48 apps,
+but 43 of them also contain \texttt{flutter\_bloc}, which depends on it;
+only two apps use \texttt{provider} without BLoC, GetX or Riverpod, so it
+is rarely the chosen state-management approach. Likewise
+\texttt{http} (52 apps) is pulled in by many plugins, and only 9 apps
+contain it without Dio. Table~\ref{tab:libs} therefore leaves out
+\texttt{provider} and \texttt{http} and lists packages that are normally
+direct dependencies.
+
+\begin{table}[t]
+\centering
+\caption{Dart packages in 55 Uzbek Flutter apps with a readable package
+list. Source: \texttt{results/uz\_extra\_stats.txt}.}
+\label{tab:libs}
+\begin{tabular}{llr}
+\toprule
+Role & Package & Apps (\%) \\
+\midrule
+Push / analytics & firebase\_core / firebase\_messaging & 91 / 89 \\
+ & firebase\_crashlytics & 64 \\
+State management & flutter\_bloc & 78 \\
+ & get (GetX) & 20 \\
+ & flutter\_riverpod & 9 \\
+Networking & dio & 82 \\
+ & retrofit & 15 \\
+Dependency injection & get\_it / injectable & 67 / 20 \\
+Storage & shared\_preferences & 87 \\
+ & flutter\_secure\_storage & 55 \\
+ & hive / sqflite / drift & 24 / 16 / 5 \\
+Routing & go\_router / auto\_route & 42 / 18 \\
+Models & equatable / freezed & 80 / 45 \\
+Maps & yandex\_mapkit / google\_maps\_flutter & 25 / 11 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Discussion}
+
+\paragraph{Why is Flutter so common?} \todo{Discuss with evidence, e.g.\
+interviews or a short survey of local developers.} Plausible factors are
+the small size of many teams, which makes one code base attractive; the
+large number of outsourcing studios building apps for several clients;
+the availability of Flutter training locally; and the fact that most
+Uzbek apps are form- and list-based business apps, for which Flutter's
+performance overhead matters little.
+
+\paragraph{Why do the largest apps stay native?} The most-installed apps
+are built by large companies (banks, telecom operators, the largest
+marketplace) that can afford separate Android and iOS teams and need deep
+platform integration. Notably, the biggest marketplace moved part of its
+code to Kotlin/Compose Multiplatform instead of Flutter, keeping a
+Kotlin-based stack while sharing code across platforms.
+
+\paragraph{Implications.} For developers and educators, the results
+suggest that Flutter skills are in high demand in the Uzbek market, but
+that native and Kotlin Multiplatform skills remain essential for the
+largest products. For researchers, the gap between app-count and
+install-weighted shares shows that framework studies should report both.
+The uniform Flutter library stack means that a vulnerability in a few
+packages (for example, \texttt{dio} or \texttt{flutter\_secure\_storage})
+would affect most local Flutter apps.
+
+% =====================================================================
+\section{Threats to Validity}
+
+\paragraph{Construct validity.} Packaging signals identify the framework
+that ships the user interface. Kotlin Multiplatform without Compose
+resources is invisible (Section 4.1), so its share is a lower bound.
+Native apps may embed small cross-platform modules; we report the main
+framework and keep all signals. Obfuscation hides Flutter package names
+but not the framework itself.
+
+\paragraph{Internal validity.} Ground-truth labels derived from F-Droid
+recipes contain errors; we checked every disagreement by hand. The
+developer-country rule relies on the address that developers declare on
+Google Play; we excluded apps with a foreign address and inspected all
+borderline cases.
+
+\paragraph{External validity.} Our sample consists of the most-installed
+Uzbek-made apps per category found through search; it is not a random
+sample of all apps, and 69 of 243 apps (about one fifth of the installs of
+non-game apps) could not be obtained, including some of the largest
+financial apps. F-Droid apps are open source and may differ from
+commercial apps. The comparison with earlier global results
+\cite{biornhansen2022playstore} mixes different years and sampling
+frames. \todo{Run \tool{} on a comparable global sample, e.g.\ from
+AndroZoo \cite{allix2016androzoo}, to compare under the same method.}
+
+\paragraph{Reliability.} Google Play data change daily; we publish the
+collected metadata with the collection date. Apps were taken from a
+third-party mirror; signature checks make tampering very unlikely but
+cannot prove that a file is the newest Play version.
+
+% =====================================================================
+\section{Conclusion}
+
+We presented \tool{}, a validated static detector of Android development
+frameworks, and used it to measure framework adoption among the most
+popular Uzbek-made Android apps. Flutter is used as often as native
+development by app count, about three times the global share reported
+for all cross-platform frameworks a few years earlier, while native
+development still dominates by installs. Future work will extend the
+study to a global sample under the same method, follow adoption over time,
+and survey local developers about their choices.
+
+\section*{Data Availability}
+The detector, scripts, app list and aggregated results are available at
+\url{https://github.com/Fayziddin2000/app_framework_study} \todo{add the Zenodo DOI}. APK files are not redistributed.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

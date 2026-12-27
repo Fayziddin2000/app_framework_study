@@ -1,0 +1,161 @@
+package,version_name,min_sdk,target_sdk,framework,native_language,all_frameworks,tags,dart_package_count,uncompressed_mb
+com.linguaapps.translator.english.uz,4.0,24,36,Native,Kotlin,,Kotlin,0,12.5
+com.avione.uz,4.26.0,24,36,Flutter,,Flutter,Kotlin,114,34.5
+com.qalpampir.qalampir.uz,2.0.0,24,33,Web hybrid (Cordova/Ionic/Capacitor),,Web hybrid (Cordova/Ionic/Capacitor),Kotlin,0,40.9
+com.axonlogic.uzrailway,5.0.27,22,36,Web hybrid (Cordova/Ionic/Capacitor),,Web hybrid (Cordova/Ionic/Capacitor),Jetpack Compose;Kotlin,0,65.8
+com.tune.milliy,2.110,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,272.5
+com.uznewmax.mytaxi,7.16.0,29,37,Native,Kotlin,,Jetpack Compose;Kotlin,0,47.3
+com.uzprog.krossvord,0.5,26,36,Unity,,Unity,IL2CPP;Kotlin,0,124.7
+com.uznewmax.mytaxidriver,7.0.7,27,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,129.4
+com.uzprog.million,2.0.0,26,36,Unity,,Unity,IL2CPP;Kotlin,0,114.1
+com.uzprog.tof,5.9,26,36,Unity,,Unity,IL2CPP;Kotlin,0,123.8
+com.uzprog.wg2,2.3,26,36,Unity,,Unity,IL2CPP;Kotlin,0,120.3
+com.uzprog.wg3,8.2.1,25,36,Unity,,Unity,IL2CPP;Kotlin,0,129.7
+com.uzprog.wg,2.3,29,36,Unity,,Unity,IL2CPP;Kotlin,0,133.7
+com.uznewmax.theflash,26.40.1,29,36,Native,Kotlin,,Compose Multiplatform library;Jetpack Compose;Kotlin,0,176.7
+com.uzprog.wordpuzzle,0.2.1,25,36,Unity,,Unity,IL2CPP;Kotlin,0,170.3
+com.uzprog.wgcross,0.4.7,23,36,Unity,,Unity,IL2CPP;Kotlin,0,110.5
+com.tisoft.uztrafficracing2,1.0,25,36,Unity,,Unity,IL2CPP;Kotlin,0,615.8
+uz.abubakir_khakimov.hemis_assistant,3.0.4,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,33.6
+ua.gov.uz,3.7.2,29,37,Native,Kotlin,,Jetpack Compose;Kotlin,0,27.9
+com.uic.uzbekcarsuic,1.1.15,24,36,Web hybrid (Cordova/Ionic/Capacitor),,Web hybrid (Cordova/Ionic/Capacitor),Kotlin,0,697.7
+ge.space.app.uzbekistan,3.25.1,29,36,Kotlin/Compose Multiplatform,,Kotlin/Compose Multiplatform,Kotlin,0,133.8
+uz.agrobank.marketplace,2.4.6,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,114,118.3
+uz.adliya.plus,1.11.5,29,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,104.7
+uz.allplay.apptv,2.50,21,35,Native,Kotlin,,Kotlin,0,25.3
+uz.AvtoImtihon_YHQ.uzbek_ozbekcha_millioner,1.0.17,29,37,Native,Kotlin,,Jetpack Compose;Kotlin,0,128.7
+com.unity.ZeexCompany.UZBPARKING,1.2.2,29,36,Unity,,Unity,IL2CPP;Kotlin,0,1142.4
+uz.asaxiy.asaxiybooks,3.36.0,24,36,Flutter,,Flutter,Kotlin,120,57.1
+com.tisoft.uzparkingunderground,1.0,25,36,Unity,,Unity,IL2CPP;Kotlin,0,1055.0
+uz.asaxiy.nasiya,1.3.5,24,36,Flutter,,Flutter,Kotlin,88,70.0
+uz.asaxiy.market,2.91.6,24,36,Flutter,,Flutter,Kotlin,176,117.4
+uz.avto.ticket,1.0.6,26,36,Flutter,,Flutter,Kotlin,79,27.8
+uz.auction.v2,3.2.1,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,96.6
+uz.ali.avto,1.9.0,23,36,Native,Kotlin,,Kotlin,0,204.4
+uz.alquran.mobile.application,4.9.13,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,230,260.8
+uz.beeline.music,3.48.1,29,36,Native,Kotlin,,Kotlin,0,77.5
+uz.behadllc.ramdancalendar,2.7.2,23,35,Native,Kotlin,,Kotlin,0,30.5
+uz.autodoc.saferoad24,2.0.3,29,36,Flutter,,Flutter,Jetpack Compose;Kotlin,83,276.5
+uz.avtoelon,26.12.28,28,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,101.5
+uz.anormobile.retail,2.52.0,26,36,Native,Kotlin,,Kotlin,0,252.4
+uz.beeline.odp,7.64.0,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,7,221.3
+uz.birbir.app,1.54.0,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,59.1
+uz.bellissimo.app,3.11.2,26,36,React Native,,React Native,Expo;Jetpack Compose;Kotlin,0,101.3
+uz.buxdu.notes,2.6,21,34,Native,Kotlin,,Kotlin,0,9.9
+uz.cyber102.cyber102,1.5.3,29,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,13.8
+uz.bloom.app,1.3.12,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,174,104.3
+uz.cinerama,5.4.05-tv,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,29.4
+uz.comnet.tvcomstb,3.1.2,24,36,React Native,,React Native,Jetpack Compose;Kotlin,0,55.6
+uz.boxette.app,1.0.27,24,36,React Native,,React Native,Expo;Hermes;Jetpack Compose;Kotlin,0,97.2
+uz.drom.yhq.test,2.0,29,37,Kotlin/Compose Multiplatform,,Kotlin/Compose Multiplatform,Jetpack Compose;Kotlin,0,32.0
+uz.devapp.bekjaandriverpro,2.0.25,26,36,Native,Kotlin,,Kotlin,0,47.5
+uz.dugonam.mobile,2.0.0,29,37,Kotlin/Compose Multiplatform,,Kotlin/Compose Multiplatform,Jetpack Compose;Kotlin,0,72.8
+uz.easylearn.enuzdict,1.8,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,22.2
+uz.datalab.verifix_hr,2.1.362,26,36,Flutter,,Flutter,Kotlin,131,162.2
+uz.eskishahar.app.uzbekimlo,1.8,21,35,Native,Java,,,0,13.2
+uz.egov.oneId,2.1.2,24,36,Flutter,,Flutter,Kotlin,3,81.4
+uz.allplay.app,7.21.3,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,103.7
+,,,,Unknown,,,,0,0.0
+uz.go.uzgo,1.0.0,24,35,Flutter,,Flutter,Kotlin,21,23.7
+uz.fb.pensiya,1.2.0,24,36,Flutter,,Flutter,Kotlin,5,119.5
+uz.goldtaksi,15.0,24,36,Native,Kotlin,,Kotlin,0,15.8
+uz.genesis.asop,2.9.26,23,37,Native,Kotlin,,Jetpack Compose;Kotlin,0,61.1
+uz.game.word.connect,3.5,24,36,Native,Kotlin,,Kotlin,0,60.5
+uz.dida.payme,3.24.1,28,36,Native,Kotlin,,Compose Multiplatform library;Jetpack Compose;Kotlin,0,160.9
+uz.hilol.multfilm,1.8.1,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,100,34.4
+uz.homiladorlik.maktabi.app,2.1.6,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,120,47.9
+uz.infopro.mix.artel_air,2.1.8_artel_air,26,35,Native,Kotlin,,Kotlin,0,16.9
+uz.hilal.tafsir,4.11.2,26,37,Flutter,,Flutter,Jetpack Compose;Kotlin,171,171.2
+uz.i_tv.player.tv,1.2.18,23,35,Native,Kotlin,,Kotlin,0,39.0
+uz.intalim,2.0.6,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,125,78.0
+uz.intellektservis.TurboTaxi,1.0.8,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,1,44.7
+uz.humogram.app,1.0.13,24,36,Native,Kotlin,,Kotlin,0,97.8
+uz.joytop.joytop_mobile,2.5.0,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,117,71.4
+uz.i_tv.player,7.9.97,21,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,57.5
+uz.kontrakt.eduuz,2.1.1,24,36,Flutter,,Flutter,Kotlin,71,33.0
+uz.kun.app,4.0.4,24,35,Native,Kotlin,,Kotlin,0,31.6
+uz.islomdan_savolvajavab.ozbekcha_millioner,1.0.21,26,37,Native,Kotlin,,Jetpack Compose;Kotlin,0,88.6
+uz.kunlikish.app,1.0.2,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,53,26.6
+uz.ibrat.farzandlari,2.6.3,24,37,Flutter,,Flutter,Jetpack Compose;Kotlin,8,193.7
+uz.kundalik.tracker,1.0.13,29,36,Native,Kotlin,,Kotlin,0,28.4
+uz.kashapp.road24jarimalar,3.8.0,26,36,Flutter,,Flutter,Kotlin,215,200.8
+uz.loyalty.korzinka,3.10.21,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,40.4
+uz.max.metrotashkent,1.1.7,23,35,Flutter,,Flutter,Kotlin,80,23.2
+uz.makfood.service.evos,3.4.3,29,36,Flutter,,Flutter,Kotlin,5,67.0
+uz.kundalik.mobile,10.0.0,24,35,Native,Kotlin,,Jetpack Compose;Kotlin,0,89.3
+uz.mib.center.it,2.8.3,23,36,Native,Kotlin,,Kotlin,0,8.4
+uz.mediapark.mediapark_client_mobile,1.8.3,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,118,124.9
+uz.mehnat.mening_ishim,3.4.3,29,36,Flutter,,Flutter,Jetpack Compose;Kotlin,118,61.3
+uz.muloqot.daryo,5.2.5,29,36,Flutter,,Flutter,Kotlin,76,41.4
+uz.mobiuz.mobiservice,3.2.0,29,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,85.2
+uz.mobiuz.music,3.47.1,29,36,Native,Kotlin,,Kotlin,0,81.5
+uz.megasoft.megataxiuser,2.6.16,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,79.0
+uz.medicalka.patient,1.1.13,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,156,194.5
+uz.murodjon_sattorov.namozoqishniorganish,3.0.0,23,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,33.0
+uz.islom,5.19.0,21,35,Native,Kotlin,,Kotlin,0,48.3
+uz.moomkin.app,1.6.2,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,157,108.1
+uz.myihma.app,1.1.12,29,36,Flutter,,Flutter,Jetpack Compose;Kotlin,146,83.9
+uz.my_meninguyim_beta,1.39,26,36,React Native,,React Native,Kotlin,0,80.3
+uz.muslim.islom.namoz,2.0.70,29,37,Kotlin/Compose Multiplatform,,Kotlin/Compose Multiplatform,Jetpack Compose;Kotlin,0,46.7
+uz.osmon.osmon_uzbekiston_ob_havosi,2.0.5,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,81,31.3
+uz.mutolaa.commercial.mutolaa,3.0.6,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,190,231.1
+uz.osonprava.app,1.10.0,24,36,Web hybrid (Cordova/Ionic/Capacitor),,Web hybrid (Cordova/Ionic/Capacitor),Kotlin,0,31.4
+uz.pdp.ussd_cods,1.2.1,23,35,Native,Kotlin,,Kotlin,0,8.1
+uz.oson.apteka,3.0.15,26,36,Flutter,,Flutter,Kotlin,134,65.2
+uz.openshop.shop,26.12.15,24,36,React Native,,React Native,Kotlin,0,89.4
+uz.pdp.ussdnew,2.0.8,19,34,Native,Kotlin,,Kotlin,0,10.4
+uz.pdp.uzmobile,2.0,19,34,Native,Kotlin,,Kotlin,0,19.1
+uz.ovi.client,2.0.44,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,132.5
+uz.plus.app,4.1.1,29,36,Flutter,,Flutter,Jetpack Compose;Kotlin,0,32.1
+uz.pharm.mobile,2.7.0,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,110,71.2
+uz.ravshanbaxranov.a4pics1word,2.9,23,36,Native,Kotlin,,Kotlin,0,24.4
+uz.radius.nasiya,2.1.4,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,145,90.2
+uz.pregnancy.calendar,v3.5.33,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,162,106.1
+uz.royal.taxi,0.2.2,26,36,Native,Kotlin,,Compose Multiplatform library;Jetpack Compose;Kotlin,0,23.5
+uz.shukurov.izohlilugat,4.0.2,21,37,Native,Kotlin,,Kotlin,0,19.2
+uz.rwc.perfectum,1.1.3,26,35,Flutter,,Flutter,Kotlin,114,98.6
+uz.softbm.radiouzonline,2.6,26,35,Native,Kotlin,,Jetpack Compose;Kotlin,0,4.8
+uz.realsoft.i.talim.imkon,1.9.2,26,36,Flutter,,Flutter,Kotlin,130,94.6
+uz.raisense.avtotest,2.3.0,24,36,Flutter,,Flutter,Kotlin,31,145.5
+uz.salomtv.client,1.4.8,23,36,Flutter,,Flutter,Jetpack Compose;Kotlin,130,99.1
+uz.smartbase.myinspector,4.0.3,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,34.1
+uz.supremeapp.obhavo,5.0,29,36,Native,Kotlin,,Kotlin,0,24.3
+uz.salesdoctor,2.8.231,26,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,99.7
+uz.spectreEnergy.uz,2.0.1,29,36,Flutter,,Flutter,Kotlin,4,63.7
+uz.ssd.egaz,1.52.77,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,37.8
+uz.teamwork.mehrgodriver,3.3.2,26,36,Native,Kotlin,,Kotlin,0,35.1
+uz.paynet.app,7.2.66,27,36,Flutter,,Flutter,Jetpack Compose;Kotlin,4,331.6
+uz.soliq.mobile,2.0.37,24,36,Flutter,,Flutter,Kotlin,4,109.5
+uz.teamwork.onlinehamshiraclient,2.0.19,26,36,Flutter,,Flutter,Kotlin,116,74.2
+uz.telecom.suvniasra,2.0.1,21,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,10.2
+,,,,Unknown,,,,0,0.0
+uz.travel.my.uzb,1.8.0,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,4,34.5
+uz.udevs.rizo_taxi_mobile,2.1.43,26,37,Flutter,,Flutter,Jetpack Compose;Kotlin,4,172.8
+uz.telecom.telecomtv,2.17.11,24,36,Native,Kotlin,,Kotlin,0,100.1
+uz.teacherJournal.app,1.7.9,29,36,Native,Kotlin,,Kotlin,0,43.6
+uz.udevs.uzdigital_mobile,1.5.17,26,36,Flutter,,Flutter,Kotlin,125,49.1
+uz.unical.misstaxi.driver,1.2.7,24,36,Kotlin/Compose Multiplatform,,Kotlin/Compose Multiplatform,Jetpack Compose;Kotlin,0,50.2
+uz.ucell.ucellmobile,2.23.4,29,37,Native,Kotlin,,Jetpack Compose;Kotlin,0,238.7
+uz.uniconsoft.ehuquqshunos,1.0.32,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,7,88.8
+uz.uniconsoft.ijro,1.1.203,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,7,61.7
+uz.uysot.marketplace,1.12.2,26,36,Flutter,,Flutter,Jetpack Compose;Kotlin,161,45.6
+uz.uzairways,1.1.21,26,36,Native,Kotlin,,Kotlin,0,34.8
+uz.uzauto.edo,1.0.1,21,34,Flutter,,Flutter,Kotlin,54,30.3
+uz.unnarsx.cherrygram,13.4.6,29,36,Native,Kotlin,,Kotlin,0,110.0
+uz.uzinfocom.airport,1.3.54,25,36,Flutter,,Flutter;Unity,IL2CPP;Kotlin,83,219.7
+uz.uzinfocom.murojaat,1.0.21,24,36,Flutter,,Flutter,Kotlin,54,23.1
+uz.uzinfocom.dmedpro,1.10.4,24,36,Flutter,,Flutter,Kotlin,4,63.5
+uz.uzinfocom.myargos,1.0.21,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,106,50.6
+uz.usoft.waiodictionary,5.6.0,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,151,159.3
+uz.uzinfocom.mygov,3.12.175,29,36,Flutter,,Flutter,Jetpack Compose;Kotlin,5,89.2
+uz.uzinfocom.dmed,3.6.3,29,36,Flutter,,Flutter,Jetpack Compose;Kotlin,6,116.9
+uz.uzinfocom.yangi_konstitutsiya,1.0.5,24,36,Flutter,,Flutter,Kotlin,35,20.6
+,,,,Unknown,,,,0,0.0
+uz.uzinfocom.myid,3.4.2_2083,24,36,Kotlin/Compose Multiplatform,,Kotlin/Compose Multiplatform,Jetpack Compose;Kotlin,0,104.0
+uz.yt.idcard.eimzo,2.2.2,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,62,32.4
+uzavtosanoat.uz,888.8.5,26,36,Flutter,,Flutter,Kotlin,87,64.1
+uz.uztelecom.telecom,4.20.1,24,36,Native,Kotlin,,Jetpack Compose;Kotlin,0,106.5
+uz.uztelecom.music,3.47.1,29,36,Native,Kotlin,,Kotlin,0,84.1
+zikr.arabic.uz.zikrlar,1.13.3,24,36,Flutter,,Flutter,Jetpack Compose;Kotlin,128,90.4
+uz.wildberries.taxi.client,1.0.28,24,35,Native,Kotlin,,Kotlin,0,80.2
+uz.uzinfocom.bbit.bbat,1.4.64-db,29,36,Flutter,,Flutter,Kotlin,116,281.5

@@ -1,0 +1,11 @@
+data/raw/
+data/fdroid_apks/*.apk
+data/fdroid_apks/*.part
+data/phone_apks/
+__pycache__/
+results/phone*
+.venv/
+data/uz_apks/*.xapk
+data/uz_apks/*.apk
+data/global_apks/*.xapk
+data/global_apks/*.apk
