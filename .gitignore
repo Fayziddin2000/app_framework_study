@@ -9,3 +9,6 @@ data/uz_apks/*.xapk
 data/uz_apks/*.apk
 data/global_apks/*.xapk
 data/global_apks/*.apk
+survey/responses*.csv
+survey/*.xlsx
+.DS_Store

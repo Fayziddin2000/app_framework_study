@@ -24,6 +24,8 @@ install google-play-scraper`), and `apkpure_fetch.py` needs
 | `tool/uz_top.py` | Top 10 Uzbek-made apps per category by installs. |
 | `tool/global_play_list.py` | Global comparison sample: top 10 apps per category (US store). |
 | `tool/apkpure_fetch.py` | Downloads apps from APKPure and verifies signatures, splits and the Google Play source stamp. |
+| `tool/compare_report.py` | Uzbek vs global comparison with Fisher's exact tests. Output: `results/uz_vs_global.md`. |
+| `tool/openalex_search.py` | Reproducible literature search in OpenAlex (see `litreview/`). |
 | `tool/uz_report.py` | Framework shares with 95% Wilson intervals and install-weighted shares. |
 | `tool/pull_phone.sh` | Pulls installed apps (base and split APKs) from a phone over adb. |
 
@@ -60,6 +62,12 @@ python3 tool/evaluate.py data/fdroid_apks/sample.csv results/fdroid.jsonl \
 python3 tool/apkpure_fetch.py data/uz_top10.csv -d data/uz_apks -o data/uz_apks/verify.csv
 python3 tool/fwscan.py data/uz_apks -o results/uz.jsonl -j 8
 python3 tool/uz_report.py --md results/uz_frameworks.md
+
+# global comparison sample
+.venv/bin/python tool/global_play_list.py -o data/global_top10.csv --md results/global_top10.md
+python3 tool/apkpure_fetch.py data/global_top10.csv -d data/global_apks -o data/global_apks/verify.csv
+python3 tool/fwscan.py data/global_apks -o results/global.jsonl -j 8
+python3 tool/compare_report.py --md results/uz_vs_global.md
 ```
 
 ## License

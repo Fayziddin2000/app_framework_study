@@ -23,7 +23,7 @@ Framework Adoption among Uzbek-Made Android Apps}
 
 \author{Fayziddin Buriyev\thanks{Independent researcher, Uzbekistan
 (B.Sc.\ Computer Engineering, Karshi State Technical University, 2025).
-E-mail: \todo{e-mail}. ORCID: \todo{ORCID iD}.}}
+E-mail: \href{mailto:boriyevfayz@gmail.com}{boriyevfayz@gmail.com}. ORCID: \href{https://orcid.org/0009-0000-4497-8148}{0009-0000-4497-8148}.}}
 
 \date{}
 
@@ -48,9 +48,11 @@ React Native, Godot, Qt and web-hybrid apps were all detected without
 error). Every APK obtained from a third-party mirror was checked against
 its signing certificate and the Google Play source stamp before use.
 Among 160 non-game apps, Flutter (45.0\%, 95\% CI 37--53\%) is used as
-often as native Android development (43.8\%), far above the roughly
-15\% share of \emph{all} cross-platform frameworks reported for Google
-Play in earlier work. Weighted by installs, however, native development
+often as native Android development (43.8\%). In a global comparison
+sample built with the same method (the ten most-installed apps per
+category of the US store, 109 non-game apps analysed), Flutter accounts
+for only 6.4\% (Fisher's exact test $p<10^{-12}$), and all cross-platform
+frameworks together for 27.5\%, against 56.2\% in Uzbekistan. Weighted by installs, however, native development
 still dominates (54.3\% against 31.6\%): Flutter apps have significantly
 fewer installs than native ones (Mann--Whitney $p=0.007$), and the
 largest banking and marketplace apps are native or built with Kotlin
@@ -118,7 +120,8 @@ Google Play, including a rule for identifying the developer's country
 and a signature-based integrity check for APKs taken from third-party
 mirrors;
 \item the first measurement of framework adoption in the Uzbek app
-market (RQ2, RQ3) and of the library stack of its Flutter apps (RQ4);
+market, compared with a global sample under the same method (RQ2, RQ3),
+and of the library stack of its Flutter apps (RQ4);
 \item a public data set and replication package.
 \end{enumerate}
 
@@ -159,45 +162,85 @@ Compose Multiplatform resources under \texttt{assets/composeResources/}.
 
 \subsection{Related work}
 
-Bi{\o}rn-Hansen et al.\ quantified the use of 13 cross-platform
-frameworks in 661{,}705 Google Play apps and found that cross-platform
-apps made up about 15\% of their data set \cite{biornhansen2022playstore}.
-The same group showed experimentally that cross-platform frameworks can
-add performance overhead compared with native Android, although some
-frameworks match native on certain metrics
-\cite{biornhansen2020performance}. Zeier identified frameworks in Android
-apps from binary code function similarity, using 524 labelled apps, and
-studied the effect of obfuscation \cite{zeier2024frameworks}. A study of
-apps distributed through Telegram found Flutter in 39.0\% of these
-underground apps, against 4.88\% in regular apps \cite{telegram2024underground}.
-A recent survey of mobile app analysis lists cross-platform packaging
-(Dart code compiled into \texttt{libapp.so}, JavaScript bundles run by a
-bridge) as one of the main obstacles to analysing modern apps, and cites
-React Native in 14 of the top 100 Google Play apps \cite{wu2026appanalysis}.
-Dart ahead-of-time snapshots are hard to decompile, which is why
-practitioner guides treat Flutter apps as a separate reverse-engineering
-case \cite{owasp2024mastgflutter}.
+\paragraph{Search.} We searched OpenAlex \cite{openalex} on 27 December
+2026 for titles and abstracts from 2018--2026 matching
+(\textit{cross-platform} OR \textit{Flutter} OR \textit{React Native} OR
+\textit{Kotlin Multiplatform} OR \textit{Xamarin}) AND (\textit{Android}
+OR \textit{mobile}) AND (\textit{empirical} OR \textit{large-scale} OR
+\textit{app store} OR \textit{Google Play} OR \textit{APK} OR \textit{in
+the wild}). Of 546 records, 158 were removed automatically (non-paper
+types, non-English, duplicates), 344 were excluded by title (mostly papers
+that only build an app with a framework) and 13 by abstract, leaving 31
+studies. Title and abstract screening was first done with an AI
+assistant (see the declaration at the end of the paper); the author then
+screened a random, stratified sample of 40 records independently,
+without seeing the first decisions. The two screeners agreed on 27 of
+the 40 records (67.5\%, Cohen's $\kappa = 0.38$, 95\% CI 0.10--0.66).
+Most disagreements came from the word \textit{cross-platform}, which
+some papers use for apps available on several stores or for unrelated
+systems, and from overviews that report little data. All 13
+disagreements were resolved by discussion; this changed five decisions
+in the full screening (four studies added, one removed). We grouped them into five themes and added relevant work found
+by citation tracking. The search string, every record and every
+screening decision are in the replication package.
 
-Other work studies frameworks from the developer side. Jo\v{s}t and
-Taneski compare cross-platform frameworks using developer surveys,
-community activity and market-adoption data
-\cite{jost2025crossplatform}. Wambua analyses
-Flutter questions on Stack Overflow from 2019 to 2023 and finds state
-management, widgets, navigation, packages and persistence to be the main
-topics \cite{wambua2024flutter}. Ilovan compares the software quality of
-Flutter, React Native and Kotlin Multiplatform apps with native Android
-and iOS baselines \cite{ilovan2026quality}. These studies describe what
-developers prefer or how frameworks perform; they do not measure which
-frameworks shipped apps actually use in a given market.
+\paragraph{Framework adoption in app stores.} Bi{\o}rn-Hansen et al.\
+quantified 13 cross-platform frameworks in 661{,}705 Google Play apps and
+found cross-platform apps to make up about 15\% of their data set
+\cite{biornhansen2022playstore}. Lee and Lee classified 1.1 million
+Android apps released between 2013 and 2024 by language, framework, JNI
+use and web technologies, and showed that real apps increasingly rely on
+cross-platform frameworks while static-analysis research still targets
+Java-based native apps \cite{lee2026trends}. Chen et al.\ proposed a tool
+that detects seven cross-platform frameworks, measured their prevalence
+among the 100 most popular apps of Google Play and the Tencent App Store,
+and showed that state-of-the-art static analysers fail on Dart and
+JavaScript code \cite{chen2024analyzers}. On iOS, Magin et al.\ analysed
+84{,}432 apps over five years and found a steady increase of Flutter and
+Kotlin, while .NET stagnated after 2020 \cite{magin2025ios}. Outside
+official stores, Flutter was found in 39.0\% of apps distributed through
+Telegram, against 4.88\% in regular apps \cite{telegram2024underground}.
+Zeier identified frameworks from binary function similarity and studied
+the effect of obfuscation \cite{zeier2024frameworks}.
 
-\todo{Optional before submission: a systematic search in Scopus and Web
-of Science (needs institutional access) with ("cross-platform" OR Flutter
-OR "React Native") AND (Android OR mobile) AND (empirical OR "app store"),
-2021--2026.}
+\paragraph{Analysis of shipped cross-platform apps.} Sterling et al.\
+compared static-analysis security reports of 1{,}000 Flutter, 1{,}000
+React Native and 1{,}000 native Kotlin apps and found modest,
+ecosystem-level differences \cite{sterling2026security}. Dart
+ahead-of-time snapshots are hard to decompile, so practitioner guides
+treat Flutter apps as a separate reverse-engineering case
+\cite{owasp2024mastgflutter}, and a recent survey of app analysis lists
+cross-platform packaging among the main obstacles for analysing modern
+apps \cite{wu2026appanalysis}.
 
-To the best of our knowledge, no study has measured framework adoption
-for a single emerging national app market, linked it to app popularity,
-or analysed the library stack of Flutter apps in the wild.
+\paragraph{Developer perspective.} In an industry survey of 101
+developers, Bi{\o}rn-Hansen et al.\ found PhoneGap, Ionic and React Native
+most used at the time, with performance and user-experience penalties
+expected by practitioners \cite{biornhansen2019industry}. Two studies of
+Stack Overflow questions describe what Flutter developers struggle with:
+state management, widgets, navigation, packages and persistence
+\cite{alanazi2024flutter,wambua2024flutter}. Jo\v{s}t and Taneski compare
+frameworks using developer surveys, community activity and market data
+\cite{jost2025crossplatform}.
+
+\paragraph{Controlled comparisons and reviews.} Most of the included
+studies (17 of 31) build the same app with several frameworks and compare
+performance, size or code quality. Bi{\o}rn-Hansen et al.\ measured the
+overhead of the bridge between cross-platform code and Android
+\cite{biornhansen2020performance}; Ilovan compared the software quality
+of Flutter, React Native and Kotlin Multiplatform implementations with
+native baselines \cite{ilovan2026quality}. A systematic review of 75
+framework evaluations by Karami et al.\ found that almost all of them use
+a prototype app \cite{karami2023impact}, and an earlier survey called for
+empirical evidence on real apps \cite{biornhansen2018survey}.
+
+\paragraph{Gap.} Adoption studies so far measure global or store-wide
+samples, use detectors that are rarely validated against ground truth,
+and do not look inside the apps of one framework. To the best of our
+knowledge, no study has measured framework adoption for a single
+emerging national app market, compared it with a global sample under the
+same method, linked it to app popularity, or analysed the library stack
+of Flutter apps in the wild.
 
 % =====================================================================
 \section{Method}
@@ -270,6 +313,17 @@ ranked the Uzbek-made apps by the exact install count that Google Play
 reports and kept the ten most-installed apps (fewer where a category had
 fewer apps), 243 apps in total.
 
+\paragraph{Global comparison sample.} To compare under the same method,
+we built a second sample for the same 35 categories from the US Google
+Play store (English interface). Candidates came from each category's
+Google Play page and two English search queries per category (105
+pages, 2{,}503 distinct apps, all read on 27--28 December 2026). As for
+the Uzbek sample, we ranked the candidates of each category by exact
+install count and kept the top ten, excluding Uzbek-made apps, which
+gave 350 apps. This sample is not a census of the world's most-installed
+apps; it is a set of highly popular apps per category drawn with the
+same ranking rule.
+
 \subsection{Obtaining and verifying APKs}
 
 We downloaded the newest version of each app from the APKPure mirror
@@ -288,12 +342,25 @@ certificates matched. Four further apps not available on APKPure were
 taken from the phone, giving \textbf{174 analysed apps} (160 non-game
 apps and 14 games). The remaining 69 apps were not available.
 
+The global sample went through the same checks. 169 of its 350 apps
+were obtained from APKPure (none failed a check; 145 carried the source
+stamp, and the 4 apps also installed on our phone had matching
+certificates), and 10 more were taken from the phone, giving
+\textbf{178 analysed global apps} (109 non-game apps and 69 games).
+Coverage is lower than for the Uzbek sample: the analysed apps account
+for 90\% of the installs of Uzbek non-game top-10 apps but only 41\% for
+the global sample, because APKPure does not offer most pre-installed
+platform apps (Google, Samsung, Microsoft, Xiaomi), which make up 82\%
+of the installs of the missing global non-game apps.
+
 \subsection{Analysis}
 
 We report shares with 95\% Wilson score intervals \cite{wilson1927}, and
 also weight non-game apps by their install counts. We compare the install
 counts of Flutter and native apps with a two-sided Mann--Whitney U test
-\cite{mannwhitney1947}. Library usage is reported for Flutter apps whose
+\cite{mannwhitney1947}, and the framework shares of the Uzbek and
+global samples with a two-sided Fisher's exact test \cite{fisher1922}.
+Library usage is reported for Flutter apps whose
 package list is readable (not obfuscated, not a debug build).
 
 % =====================================================================
@@ -349,12 +416,55 @@ Android development (43.8\%)}; the confidence intervals overlap almost
 completely. React Native, web hybrids and Compose Multiplatform each
 account for about 4\%. Games are a separate world: 12 of 14 use Unity.
 
-For comparison, Bi{\o}rn-Hansen et al.\ found that \emph{all}
-cross-platform frameworks together accounted for about 15\% of Google
-Play apps around 2020 \cite{biornhansen2022playstore}. Even allowing for
-the different time and sampling (their sample was not limited to popular
-apps), Flutter alone is about three times as common among popular Uzbek
-apps as all cross-platform frameworks were globally.
+\paragraph{Comparison with global top apps.} Table~\ref{tab:global}
+compares the two samples. Among global non-game top apps, native
+development dominates (72.5\%), React Native is the most common
+cross-platform framework (13.8\%), and Flutter accounts for 6.4\%. The
+Uzbek sample uses Flutter seven times as often (45.0\% against 6.4\%,
+Fisher's exact $p<10^{-12}$) and cross-platform frameworks in general
+twice as often (56.2\% against 27.5\%), while React Native is
+significantly \emph{less} common in Uzbekistan (3.8\% against 13.8\%,
+$p=0.004$). Weighted by installs the contrast is even sharper: Flutter
+holds 31.6\% of the installs of Uzbek non-game apps but 0.8\% of the
+global ones. Kotlin/Compose Multiplatform has a similar share in both
+samples (3.8\% and 4.6\%); globally it appears in apps such as Netflix,
+McDonald's and Babbel. The global Flutter apps include Google Classroom,
+Nubank and two Yandex apps; the global React Native apps include
+LinkedIn, Microsoft Teams, Prime Video and PhonePe. Among games, Unity
+leads in both samples (85.7\% and 65.2\%; the difference is not
+significant).
+
+The global result is consistent with earlier store-wide measurements:
+Bi{\o}rn-Hansen et al.\ found about 15\% cross-platform apps in a much
+broader Google Play sample around 2020 \cite{biornhansen2022playstore}.
+The Uzbek market thus departs from the global pattern not by using more
+cross-platform frameworks in general, but by its strong concentration
+on one of them.
+
+\begin{table}[t]
+\centering
+\caption{Uzbek-made vs.\ global top-10 apps per category, analysed with
+the same method (non-game apps). $p$: two-sided Fisher's exact test.
+Source: \texttt{results/uz\_vs\_global.md}.}
+\label{tab:global}
+\begin{tabular}{lrrr}
+\toprule
+Framework & Uzbekistan (\%) & Global (\%) & $p$ \\
+& $n=160$ & $n=109$ & \\
+\midrule
+Native (Kotlin/Java) & 43.8 & 72.5 & $<0.001$ \\
+Flutter & 45.0 & 6.4 & $<0.001$ \\
+React Native & 3.8 & 13.8 & 0.004 \\
+Kotlin/Compose Multiplatform & 3.8 & 4.6 & 0.76 \\
+Web hybrid & 3.8 & 0.9 & 0.25 \\
+Other (Unity, .NET) & 0.0 & 1.8 & -- \\
+\midrule
+Any cross-platform framework & 56.2 & 27.5 & \\
+Flutter, weighted by installs & 31.6 & 0.8 & \\
+Native, weighted by installs & 54.3 & 92.8 & \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{table}[t]
 \centering
@@ -457,6 +567,7 @@ Minimum and target SDK levels hardly differ (median minSdk 26 against 25;
 targetSdk 36 for both).
 
 \subsection{RQ4: Libraries of Flutter apps}
+\label{sec:rq4}
 
 The package list was readable for 55 of the 72 Flutter apps; 17 (24\%)
 were built with \texttt{--obfuscate}, among them several government and
@@ -524,6 +635,15 @@ platform integration. Notably, the biggest marketplace moved part of its
 code to Kotlin/Compose Multiplatform instead of Flutter, keeping a
 Kotlin-based stack while sharing code across platforms.
 
+\paragraph{A local ecosystem effect.} Because the global sample was
+analysed with the same detector, ranking rule and integrity checks, the
+difference in Flutter adoption cannot be explained by method. It points
+to a property of the local ecosystem: once training centres, outsourcing
+studios and employers converge on one framework, its supply of developers
+and shared libraries makes the next project choose it again. The uniform
+library stack of Uzbek Flutter apps (Section~\ref{sec:rq4}) is
+consistent with such a shared, self-reinforcing practice.
+
 \paragraph{Implications.} For developers and educators, the results
 suggest that Flutter skills are in high demand in the Uzbek market, but
 that native and Kotlin Multiplatform skills remain essential for the
@@ -551,13 +671,22 @@ borderline cases.
 
 \paragraph{External validity.} Our sample consists of the most-installed
 Uzbek-made apps per category found through search; it is not a random
-sample of all apps, and 69 of 243 apps (about one fifth of the installs of
-non-game apps) could not be obtained, including some of the largest
-financial apps. F-Droid apps are open source and may differ from
-commercial apps. The comparison with earlier global results
-\cite{biornhansen2022playstore} mixes different years and sampling
-frames. \todo{Run \tool{} on a comparable global sample, e.g.\ from
-AndroZoo \cite{allix2016androzoo}, to compare under the same method.}
+sample of all apps, and 69 of 243 apps (about one tenth of the installs
+of non-game apps) could not be obtained, including some of the largest
+financial apps. In the worst case, where all missing Uzbek non-game apps
+were native, Flutter's share would still be 34.8\%. The global sample
+covers only 41\% of the installs of its non-game apps; the missing apps
+are dominated by pre-installed apps of platform vendors, which are
+generally native, so the global Flutter share is more likely to be
+overestimated than underestimated. The global sample is drawn from the
+US store and from category pages and searches, so it reflects apps that
+are popular worldwide and in the US rather than a random global sample.
+In very large apps a framework may power only part of the app (for
+example, Compose Multiplatform design-system components in Netflix, or
+an embedded Unity module in Duolingo); \tool{} reports the framework
+whose signals are present, which overstates the cross-platform share
+of such apps. F-Droid apps are open source and may differ from
+commercial apps.
 
 \paragraph{Reliability.} Google Play data change daily; we publish the
 collected metadata with the collection date. Apps were taken from a
@@ -570,11 +699,22 @@ cannot prove that a file is the newest Play version.
 We presented \tool{}, a validated static detector of Android development
 frameworks, and used it to measure framework adoption among the most
 popular Uzbek-made Android apps. Flutter is used as often as native
-development by app count, about three times the global share reported
-for all cross-platform frameworks a few years earlier, while native
-development still dominates by installs. Future work will extend the
-study to a global sample under the same method, follow adoption over time,
-and survey local developers about their choices.
+development by app count, seven times as often as among global top apps
+analysed with the same method, while native development still dominates
+by installs. Future work will follow adoption over time, extend the
+comparison to other emerging markets, and survey local developers about
+their choices.
+
+\section*{Declaration of Generative AI Use}
+During this work the author used Claude (Anthropic, model Claude Opus
+5.5), an AI assistant, to write and debug the analysis scripts, to run the
+data collection, to do the first round of literature screening, and to
+draft and edit the text of the manuscript. The author designed the study,
+checked the scripts and their output, verified every cited reference
+against its publisher record, independently re-screened a sample of the
+literature records, and reviewed and edited all text. The author takes
+full responsibility for the content of the publication. The AI assistant
+is not an author.
 
 \section*{Data Availability}
 The detector, scripts, app list and aggregated results are available at
